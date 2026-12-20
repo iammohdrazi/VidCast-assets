@@ -6,14 +6,15 @@
     <title>VidCast — Animated Explainer Video Studio for Windows</title>
     <meta
       name="description"
-      content="Build polished animated explainer videos from ready-made cartoon characters, props, and parallax backgrounds on Windows. Free, offline-capable, on-demand assets."
+      content="Create polished animated explainer videos from ready-made cartoon characters, props, and parallax backgrounds on Windows. Free, open source, offline-capable."
     />
     <meta property="og:title" content="VidCast — Animated Explainer Video Studio" />
     <meta
       property="og:description"
-      content="Create animated cartoon videos without drawing or filming. Download assets on demand."
+      content="No drawing. No filming. No accounts. Build cartoon explainer videos on Windows with on-demand assets."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://iammohdrazi.github.io/VidCast-assets/" />
     <link rel="icon" href="./assets/favicon.ico" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -24,147 +25,350 @@
           <img src="./assets/logo.png" alt="VidCast logo" width="32" height="32" />
           <span>VidCast</span>
         </a>
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Primary navigation">
           <a href="#features">Features</a>
           <a href="#how">How it works</a>
-          <a href="#browser">Asset Browser</a>
-          <a href="#install">Install Guide</a>
+          <a href="#browser">Assets</a>
+          <a href="#install">Install</a>
           <a href="#faq">FAQ</a>
-          <button id="theme-toggle" class="btn-outline" type="button" aria-label="Toggle theme">
-            Theme
+          <button id="theme-toggle" class="btn-ghost" type="button" aria-label="Toggle dark/light theme">
+            <span id="theme-icon" aria-hidden="true">☀</span>
           </button>
+          <a
+            class="btn-nav"
+            href="https://github.com/iammohdrazi/VidCast/releases/latest"
+            target="_blank"
+            rel="noopener"
+          >
+            Download
+          </a>
         </nav>
       </div>
     </header>
 
     <main id="top">
-      <section class="hero container">
-        <img class="hero-logo" src="./assets/logo.png" alt="VidCast" width="84" height="84" />
-        <h1>Animated explainer videos, made effortlessly.</h1>
-        <p class="subtitle">
-          A fast Windows desktop studio with flat-vector cartoon characters, parallax backgrounds,
-          walk-cycle sync, and FFmpeg MP4 export. No drawing, no filming, no accounts.
-        </p>
-        <div class="hero-actions">
-          <a
-            id="download-btn"
-            class="btn-primary"
-            href="https://github.com/iammohdrazi/VidCast/releases/latest"
-            target="_blank"
-            rel="noopener"
-          >
-            Download for Windows
-          </a>
-          <span id="version-badge" class="pill">Latest release</span>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <span id="version-badge">Windows 10 / 11 (x64) · Open Source (MIT)</span>
+          </div>
+          <h1>
+            Create animated explainer videos <span class="gradient-text">without drawing.</span>
+          </h1>
+          <p class="subtitle">
+            A fast Windows desktop studio packed with flat-vector cartoon characters, layered
+            parallax backgrounds, automatic walk-cycle sync, and crisp FFmpeg MP4 export. No
+            subscriptions, no accounts, no cloud lock-in.
+          </p>
+          <div class="hero-actions">
+            <a
+              id="download-btn"
+              class="btn-primary"
+              href="https://github.com/iammohdrazi/VidCast/releases/latest"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download for Windows
+            </a>
+            <a
+              class="btn-secondary"
+              href="https://github.com/iammohdrazi/VidCast"
+              target="_blank"
+              rel="noopener"
+            >
+              View on GitHub
+            </a>
+          </div>
+          <p class="tiny-note">
+            Lightweight installer · Assets download on demand from GitHub Releases with SHA-256 verification.
+          </p>
+
+          <!-- STUDIO MOCKUP -->
+          <div class="studio-mock" aria-label="VidCast editor interface preview">
+            <div class="mock-topbar">
+              <div class="mock-dots"><span></span><span></span><span></span></div>
+              <div class="mock-title">VidCast Studio — Explainer_Scene_01.vidcast</div>
+              <div class="mock-pill">Up to date</div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-sidebar">
+                <div class="mock-tab active">Chars</div>
+                <div class="mock-tab">Elements</div>
+                <div class="mock-tab">BG</div>
+                <div class="mock-grid">
+                  <div class="mock-tile"></div>
+                  <div class="mock-tile"></div>
+                  <div class="mock-tile"></div>
+                  <div class="mock-tile"></div>
+                </div>
+              </div>
+              <div class="mock-stage">
+                <div class="mock-sun"></div>
+                <div class="mock-hill far"></div>
+                <div class="mock-hill near"></div>
+                <div class="mock-road"></div>
+                <div class="mock-char" title="Animated cartoon character">
+                  <div class="mc-head"></div>
+                  <div class="mc-body"></div>
+                  <div class="mc-legs"><span></span><span></span></div>
+                </div>
+                <div class="mock-bubble">Walk Sync: 140 px/s</div>
+              </div>
+              <div class="mock-props">
+                <div class="mock-line w80"></div>
+                <div class="mock-line w60"></div>
+                <div class="mock-line w90"></div>
+                <div class="mock-line w50"></div>
+              </div>
+            </div>
+            <div class="mock-timeline">
+              <div class="track"><span class="bar b1" style="width: 68%">Walk → Wave</span></div>
+              <div class="track"><span class="bar b2" style="width: 85%">Scrolling City Parallax</span></div>
+              <div class="track"><span class="bar b3" style="width: 45%; margin-left: 15%">Speech Bubble</span></div>
+            </div>
+          </div>
         </div>
-        <p class="tiny-note">
-          Windows 10/11 (x64) · Installer contains no bundled art; assets download on demand from
-          GitHub Releases.
-        </p>
       </section>
 
+      <!-- LIVE STATS -->
+      <section class="stats-section container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-num" id="stat-chars">60+</div>
+            <div class="stat-label">Characters</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-elements">120+</div>
+            <div class="stat-label">Props &amp; Elements</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-bgs">60+</div>
+            <div class="stat-label">Backgrounds</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-anims">140+</div>
+            <div class="stat-label">Animations</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="stat-audio">100+</div>
+            <div class="stat-label">SFX &amp; Loops</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
       <section id="features" class="section container">
-        <h2>Why VidCast?</h2>
+        <div class="section-head">
+          <span class="eyebrow">Built for creators</span>
+          <h2>Everything you need for polished explainers</h2>
+          <p>Designed around deterministic animation so your preview and exported MP4 always match.</p>
+        </div>
         <div class="grid-3">
           <div class="card">
-            <h3>On-Demand Library</h3>
+            <div class="icon-box blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+            </div>
+            <h3>On-Demand Asset Library</h3>
             <p>
-              Browse hundreds of characters, elements, parallax backgrounds, animations, and SFX.
-              Download only what you use—verified with SHA-256.
+              Browse hundreds of characters, props, parallax backgrounds, and audio loops. Download
+              only the items you use—cached locally inside your install folder for offline editing.
             </p>
           </div>
           <div class="card">
+            <div class="icon-box green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18"/><path d="m15 6 6 6-6 6"/></svg>
+            </div>
             <h3>Walk / Parallax Sync</h3>
             <p>
-              When a character walks or runs, ground elements and multi-layer parallax backgrounds
-              scroll deterministically at exact stride speed.
+              When a character plays <em>walk</em> or <em>run</em>, ground elements and multi-layer
+              parallax backgrounds automatically scroll opposite at exact stride speed.
             </p>
           </div>
           <div class="card">
-            <h3>Crisp MP4 Export</h3>
+            <div class="icon-box orange">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg>
+            </div>
+            <h3>Deterministic MP4 Export</h3>
             <p>
-              Deterministic frame-by-frame rendering streamed to FFmpeg at 720p, 1080p, or 4K
-              (24/30/60 fps) with progress and cancel support.
+              Frame-by-frame rendering streamed directly into bundled FFmpeg at 720p, 1080p, or 4K
+              (24, 30, or 60 fps) with progress tracking and instant cancel.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon-box purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            </div>
+            <h3>Layered SVG Characters</h3>
+            <p>
+              Every profession is built from transparent flat-vector layers with pivots, flip
+              support, and multiple outfit color variants for consistent comic-book visuals.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon-box teal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Verified &amp; Private</h3>
+            <p>
+              No accounts, no telemetry, no hidden uploads. Every downloaded asset is verified
+              against its SHA-256 hash from an allow-listed HTTPS origin.
+            </p>
+          </div>
+          <div class="card">
+            <div class="icon-box pink">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/></svg>
+            </div>
+            <h3>Multi-Segment Timeline</h3>
+            <p>
+              Reorder scenes with drag-and-drop, add fade/dissolve/slide/wipe/push/zoom
+              transitions, snap to grid, and undo/redo every edit effortlessly.
             </p>
           </div>
         </div>
       </section>
 
+      <!-- HOW IT WORKS -->
       <section id="how" class="section container">
-        <h2>How it works in 4 steps</h2>
-        <div class="grid-4">
-          <div class="card"><strong>1. Install</strong><p>Pick your install folder (per-user, no Admin needed).</p></div>
-          <div class="card"><strong>2. Prepare</strong><p>First launch downloads the tiny catalog index only.</p></div>
-          <div class="card"><strong>3. Create</strong><p>Download items on demand, animate on the timeline.</p></div>
-          <div class="card"><strong>4. Export</strong><p>Render a polished MP4 ready for YouTube or Shorts.</p></div>
+        <div class="section-head">
+          <span class="eyebrow">Simple workflow</span>
+          <h2>From idea to MP4 in 4 steps</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Install</h3>
+            <p>Run the Windows setup wizard and pick your install folder (per-user, no Admin rights needed).</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Prepare</h3>
+            <p>First launch fetches only the tiny catalog index and animation JSONs in seconds.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Animate</h3>
+            <p>Download characters and props on demand, place them on the stage, and sequence your timeline.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Export</h3>
+            <p>Render a crisp MP4 ready for YouTube, Shorts/Reels (9:16), courses, or presentations.</p>
+          </div>
         </div>
       </section>
 
+      <!-- ASSET BROWSER -->
       <section id="browser" class="section container">
-        <h2>Asset Browser (View Only)</h2>
-        <div class="browser-controls">
-          <input id="asset-search" type="search" placeholder="Search characters, elements, backgrounds..." />
-          <select id="asset-category">
-            <option value="characters">Characters</option>
-            <option value="elements">Elements</option>
-            <option value="backgrounds">Backgrounds</option>
-            <option value="audio">Audio</option>
-          </select>
+        <div class="section-head">
+          <span class="eyebrow">Live catalog</span>
+          <h2>Browse the Asset Library</h2>
+          <p>View-only preview loaded straight from <code>catalog/*.json</code>. Download items inside the VidCast app.</p>
         </div>
+        <div class="browser-toolbar">
+          <div class="tab-pills" role="tablist">
+            <button class="tab-pill active" data-cat="characters" type="button">Characters</button>
+            <button class="tab-pill" data-cat="elements" type="button">Elements</button>
+            <button class="tab-pill" data-cat="backgrounds" type="button">Backgrounds</button>
+            <button class="tab-pill" data-cat="audio" type="button">Audio</button>
+          </div>
+          <input id="asset-search" class="search-input" type="search" placeholder="Search by name, category, or tag..." />
+        </div>
+        <div id="asset-meta" class="tiny-note" style="margin-bottom: 12px;"></div>
         <div id="asset-grid" class="asset-grid">
           <p class="tiny-note">Loading catalog...</p>
         </div>
-      </section>
-
-      <section id="install" class="section container">
-        <h2>Install Guide &amp; SmartScreen Note</h2>
-        <div class="card">
-          <p>
-            Download <code>VidCast-Setup-X.Y.Z.exe</code> from the latest GitHub Release and run
-            the setup wizard to choose your installation directory. All downloaded assets live
-            inside <code>&lt;installDir&gt;\data\</code>.
-          </p>
-          <p style="margin-top: 10px">
-            <strong>Windows SmartScreen note:</strong> Because community builds are unsigned,
-            Windows may show "Windows protected your PC". Click <em>More info</em> →
-            <em>Run anyway</em> to proceed.
-          </p>
+        <div id="asset-more-wrap" style="text-align: center; margin-top: 20px; display: none;">
+          <button id="asset-more-btn" class="btn-secondary" type="button">Load more</button>
         </div>
       </section>
 
-      <section id="faq" class="section container">
-        <h2>FAQ &amp; Privacy</h2>
+      <!-- INSTALL GUIDE -->
+      <section id="install" class="section container">
+        <div class="section-head">
+          <span class="eyebrow">Getting started</span>
+          <h2>Installation &amp; SmartScreen Note</h2>
+        </div>
         <div class="grid-2">
           <div class="card">
-            <h3>Privacy</h3>
+            <h3>Supported Windows Versions</h3>
             <p>
-              VidCast has no user accounts, no analytics, and no tracking. Network requests only
+              Windows 10 (64-bit) and Windows 11 (64-bit). All downloaded content and cached
+              thumbnails stay neatly inside <code>&lt;installDir&gt;\data\</code>. Uninstalling asks
+              before deleting your downloaded data folder.
+            </p>
+          </div>
+          <div class="card callout">
+            <h3>Windows SmartScreen Note</h3>
+            <p>
+              Because community builds are unsigned, Windows Defender SmartScreen may display
+              <em>"Windows protected your PC"</em>. Click <strong>More info</strong> →
+              <strong>Run anyway</strong> to launch the installer.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section container">
+        <div class="section-head">
+          <span class="eyebrow">Answers</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is VidCast free for commercial videos?</summary>
+            <p>
+              Yes! The VidCast app is MIT-licensed open source, and the asset library is free to
+              use inside any video you export with VidCast (including YouTube, client, and
+              commercial projects). Only redistributing the raw files as a standalone asset pack is
+              prohibited.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Does VidCast work offline after setup?</summary>
+            <p>
+              Yes. Once you download the characters, elements, and backgrounds you need, they live
+              in your local <code>data/</code> folder and work completely offline.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Does VidCast collect any personal data or require an account?</summary>
+            <p>
+              Never. There are no accounts, no analytics, and no tracking. Network requests only
               contact <code>api.github.com</code>, <code>cdn.jsdelivr.net</code>, and
-              <code>raw.githubusercontent.com</code>.
+              <code>raw.githubusercontent.com</code> to fetch public catalog files.
             </p>
-          </div>
-          <div class="card">
-            <h3>Asset License</h3>
+          </details>
+          <details class="faq-item">
+            <summary>Can I request new characters or props?</summary>
             <p>
-              Assets are free to use inside videos created with VidCast, including commercial
-              videos. Redistributing the raw files as a standalone pack is not allowed.
+              Yes — open an issue in the
+              <a href="https://github.com/iammohdrazi/VidCast-assets/issues" target="_blank" rel="noopener">VidCast-assets repository</a>
+              or submit a pull request editing <code>ASSET_PLAN.md</code>.
             </p>
-          </div>
+          </details>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer container">
-      <p>VidCast · Open Source (MIT) · No tracking · Static GitHub Pages site</p>
-      <p>
-        <a href="https://github.com/iammohdrazi/VidCast/issues" target="_blank" rel="noopener">
-          Report an issue
-        </a>
-        ·
-        <a href="https://github.com/iammohdrazi/VidCast-assets" target="_blank" rel="noopener">
-          Assets Repo
-        </a>
-      </p>
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div class="footer-brand">
+          <img src="./assets/logo.png" alt="" width="24" height="24" />
+          <span>VidCast</span>
+          <span class="muted">· Open Source (MIT) · Zero Tracking</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/iammohdrazi/VidCast" target="_blank" rel="noopener">App Repo</a>
+          <a href="https://github.com/iammohdrazi/VidCast-assets" target="_blank" rel="noopener">Assets Repo</a>
+          <a href="https://github.com/iammohdrazi/VidCast/releases/latest" target="_blank" rel="noopener">Releases</a>
+          <a href="https://github.com/iammohdrazi/VidCast/issues" target="_blank" rel="noopener">Issues</a>
+        </div>
+      </div>
     </footer>
 
     <script src="./app.js"></script>
