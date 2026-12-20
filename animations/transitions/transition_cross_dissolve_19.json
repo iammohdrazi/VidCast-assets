@@ -1,0 +1,7 @@
+{
+  "id": "transition_cross_dissolve_19",
+  "name": "cross dissolve 19",
+  "duration": 1,
+  "easing": "easeInOutCubic",
+  "effect": "cross_dissolve"
+}

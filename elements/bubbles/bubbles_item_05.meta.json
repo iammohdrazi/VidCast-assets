@@ -1,0 +1,24 @@
+{
+  "id": "bubbles_item_05",
+  "name": "Bubbles Prop 5",
+  "version": "1.0.0",
+  "defaultLayer": "foreground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "bubbles",
+    "bubbles_item_05",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

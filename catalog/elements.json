@@ -1,0 +1,4206 @@
+{
+  "version": "1.0.0",
+  "count": 120,
+  "items": [
+    {
+      "id": "bubbles_item_01",
+      "name": "Bubbles Prop 1",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_01.svg",
+      "file": "elements/bubbles/bubbles_item_01.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_01.svg",
+          "size": 198,
+          "sha256": "805405b65bb621d7c514cb0481798ac675fc3348fc436eac5170e002ab17a2c9"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_02",
+      "name": "Bubbles Prop 2",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_02.svg",
+      "file": "elements/bubbles/bubbles_item_02.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_02.svg",
+          "size": 209,
+          "sha256": "1630de5c1268c3cd3f087a37f2602acb27b9bda48a18ce7ce7079312285b7718"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_03",
+      "name": "Bubbles Prop 3",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_03.svg",
+      "file": "elements/bubbles/bubbles_item_03.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_03.svg",
+          "size": 177,
+          "sha256": "235cd6c7f4743c0970a26be02c0cc3ba646a553aae621cbc78dc9b6319f26cc8"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_04",
+      "name": "Bubbles Prop 4",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_04.svg",
+      "file": "elements/bubbles/bubbles_item_04.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_04.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_05",
+      "name": "Bubbles Prop 5",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_05.svg",
+      "file": "elements/bubbles/bubbles_item_05.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_05.svg",
+          "size": 209,
+          "sha256": "191e9bf36418b87671524d6a8fdf2b3fec2d49572779bff33f7cf192eb0c1dc3"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_06",
+      "name": "Bubbles Prop 6",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_06.svg",
+      "file": "elements/bubbles/bubbles_item_06.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_06.svg",
+          "size": 177,
+          "sha256": "1c4d1b71904cc6a334e6b44a25705d0ee8efa7a7ec9b7c3f1a597d63a977e4b2"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_07",
+      "name": "Bubbles Prop 7",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_07.svg",
+      "file": "elements/bubbles/bubbles_item_07.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_07.svg",
+          "size": 198,
+          "sha256": "32ba41a3df5f69d24a1175019bed3784b8eebaae232f24c6d95023eb87864d3b"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_08",
+      "name": "Bubbles Prop 8",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_08.svg",
+      "file": "elements/bubbles/bubbles_item_08.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_08.svg",
+          "size": 209,
+          "sha256": "50be59bea54e4b030fe5c3cfe0e7e2821f29e663d2480ef779e539caccbdac66"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_09",
+      "name": "Bubbles Prop 9",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_09.svg",
+      "file": "elements/bubbles/bubbles_item_09.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_09.svg",
+          "size": 177,
+          "sha256": "a63441bbfca97569efb9ed59f4e9d0856cbf7915775366cee5b83f1a7e7ab670"
+        }
+      ]
+    },
+    {
+      "id": "bubbles_item_10",
+      "name": "Bubbles Prop 10",
+      "category": "bubbles",
+      "tags": [
+        "bubbles",
+        "bubbles_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/bubbles/bubbles_item_10.svg",
+      "file": "elements/bubbles/bubbles_item_10.svg",
+      "files": [
+        {
+          "path": "elements/bubbles/bubbles_item_10.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "city_item_01",
+      "name": "City Prop 1",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_01.svg",
+      "file": "elements/city/city_item_01.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_01.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "city_item_02",
+      "name": "City Prop 2",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_02.svg",
+      "file": "elements/city/city_item_02.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_02.svg",
+          "size": 209,
+          "sha256": "45962cec10f9f67cd75d071c3935784c64c71f134125219643ea378a2ef7ebbf"
+        }
+      ]
+    },
+    {
+      "id": "city_item_03",
+      "name": "City Prop 3",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_03.svg",
+      "file": "elements/city/city_item_03.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_03.svg",
+          "size": 177,
+          "sha256": "bfc7a059f1b74f2ed17d08d5a1f8c28df5c7c0a732a263a2647d3b91aebb300b"
+        }
+      ]
+    },
+    {
+      "id": "city_item_04",
+      "name": "City Prop 4",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_04.svg",
+      "file": "elements/city/city_item_04.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_04.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "city_item_05",
+      "name": "City Prop 5",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_05.svg",
+      "file": "elements/city/city_item_05.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_05.svg",
+          "size": 209,
+          "sha256": "f0bf5cc7edfe43ba9bfaf101be3f20609f2d69ed3a9034bea274efb21804bbdb"
+        }
+      ]
+    },
+    {
+      "id": "city_item_06",
+      "name": "City Prop 6",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_06.svg",
+      "file": "elements/city/city_item_06.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_06.svg",
+          "size": 177,
+          "sha256": "9d25f657dd2115a5ddc0dfa9dcee3bf36b6e04daf392e77436730ff64d8f38b3"
+        }
+      ]
+    },
+    {
+      "id": "city_item_07",
+      "name": "City Prop 7",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_07.svg",
+      "file": "elements/city/city_item_07.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_07.svg",
+          "size": 198,
+          "sha256": "805405b65bb621d7c514cb0481798ac675fc3348fc436eac5170e002ab17a2c9"
+        }
+      ]
+    },
+    {
+      "id": "city_item_08",
+      "name": "City Prop 8",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_08.svg",
+      "file": "elements/city/city_item_08.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_08.svg",
+          "size": 209,
+          "sha256": "1630de5c1268c3cd3f087a37f2602acb27b9bda48a18ce7ce7079312285b7718"
+        }
+      ]
+    },
+    {
+      "id": "city_item_09",
+      "name": "City Prop 9",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_09.svg",
+      "file": "elements/city/city_item_09.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_09.svg",
+          "size": 177,
+          "sha256": "235cd6c7f4743c0970a26be02c0cc3ba646a553aae621cbc78dc9b6319f26cc8"
+        }
+      ]
+    },
+    {
+      "id": "city_item_10",
+      "name": "City Prop 10",
+      "category": "city",
+      "tags": [
+        "city",
+        "city_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/city_item_10.svg",
+      "file": "elements/city/city_item_10.svg",
+      "files": [
+        {
+          "path": "elements/city/city_item_10.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_01",
+      "name": "Effects Prop 1",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_01.svg",
+      "file": "elements/effects/effects_item_01.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_01.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_02",
+      "name": "Effects Prop 2",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_02.svg",
+      "file": "elements/effects/effects_item_02.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_02.svg",
+          "size": 209,
+          "sha256": "09dd01875b12157ec64e632fd1b5a8281eef5dbb07fe1cca40cc5066dbe077b7"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_03",
+      "name": "Effects Prop 3",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_03.svg",
+      "file": "elements/effects/effects_item_03.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_03.svg",
+          "size": 177,
+          "sha256": "79568e569920601ddcfa15aff26605184b1e84804555395a13eea750083489de"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_04",
+      "name": "Effects Prop 4",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_04.svg",
+      "file": "elements/effects/effects_item_04.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_04.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_05",
+      "name": "Effects Prop 5",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_05.svg",
+      "file": "elements/effects/effects_item_05.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_05.svg",
+          "size": 209,
+          "sha256": "641b477b6040fc4c2212f79b996324fbddaa0aff4459b2c95609d4065842f9c5"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_06",
+      "name": "Effects Prop 6",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_06.svg",
+      "file": "elements/effects/effects_item_06.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_06.svg",
+          "size": 177,
+          "sha256": "9c6f2590705d5adb5e72590bcba93b1261cf5c82310e5ecb02385591d0daf5a7"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_07",
+      "name": "Effects Prop 7",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_07.svg",
+      "file": "elements/effects/effects_item_07.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_07.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_08",
+      "name": "Effects Prop 8",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_08.svg",
+      "file": "elements/effects/effects_item_08.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_08.svg",
+          "size": 209,
+          "sha256": "45962cec10f9f67cd75d071c3935784c64c71f134125219643ea378a2ef7ebbf"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_09",
+      "name": "Effects Prop 9",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_09.svg",
+      "file": "elements/effects/effects_item_09.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_09.svg",
+          "size": 177,
+          "sha256": "bfc7a059f1b74f2ed17d08d5a1f8c28df5c7c0a732a263a2647d3b91aebb300b"
+        }
+      ]
+    },
+    {
+      "id": "effects_item_10",
+      "name": "Effects Prop 10",
+      "category": "effects",
+      "tags": [
+        "effects",
+        "effects_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/effects_item_10.svg",
+      "file": "elements/effects/effects_item_10.svg",
+      "files": [
+        {
+          "path": "elements/effects/effects_item_10.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "food_item_01",
+      "name": "Food Prop 1",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_01.svg",
+      "file": "elements/food/food_item_01.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_01.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "food_item_02",
+      "name": "Food Prop 2",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_02.svg",
+      "file": "elements/food/food_item_02.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_02.svg",
+          "size": 209,
+          "sha256": "191e9bf36418b87671524d6a8fdf2b3fec2d49572779bff33f7cf192eb0c1dc3"
+        }
+      ]
+    },
+    {
+      "id": "food_item_03",
+      "name": "Food Prop 3",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_03.svg",
+      "file": "elements/food/food_item_03.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_03.svg",
+          "size": 177,
+          "sha256": "1c4d1b71904cc6a334e6b44a25705d0ee8efa7a7ec9b7c3f1a597d63a977e4b2"
+        }
+      ]
+    },
+    {
+      "id": "food_item_04",
+      "name": "Food Prop 4",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_04.svg",
+      "file": "elements/food/food_item_04.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_04.svg",
+          "size": 198,
+          "sha256": "32ba41a3df5f69d24a1175019bed3784b8eebaae232f24c6d95023eb87864d3b"
+        }
+      ]
+    },
+    {
+      "id": "food_item_05",
+      "name": "Food Prop 5",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_05.svg",
+      "file": "elements/food/food_item_05.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_05.svg",
+          "size": 209,
+          "sha256": "50be59bea54e4b030fe5c3cfe0e7e2821f29e663d2480ef779e539caccbdac66"
+        }
+      ]
+    },
+    {
+      "id": "food_item_06",
+      "name": "Food Prop 6",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_06.svg",
+      "file": "elements/food/food_item_06.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_06.svg",
+          "size": 177,
+          "sha256": "a63441bbfca97569efb9ed59f4e9d0856cbf7915775366cee5b83f1a7e7ab670"
+        }
+      ]
+    },
+    {
+      "id": "food_item_07",
+      "name": "Food Prop 7",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_07.svg",
+      "file": "elements/food/food_item_07.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_07.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "food_item_08",
+      "name": "Food Prop 8",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_08.svg",
+      "file": "elements/food/food_item_08.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_08.svg",
+          "size": 209,
+          "sha256": "8aad07c705258df312fce009d63c4f291c4440a5833f9318023a321bf27dd05e"
+        }
+      ]
+    },
+    {
+      "id": "food_item_09",
+      "name": "Food Prop 9",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_09.svg",
+      "file": "elements/food/food_item_09.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_09.svg",
+          "size": 177,
+          "sha256": "c6e5164360b0f85f2e6a237a33c994c267d1a2e409e0cd33c778c3c8d9bb5b8c"
+        }
+      ]
+    },
+    {
+      "id": "food_item_10",
+      "name": "Food Prop 10",
+      "category": "food",
+      "tags": [
+        "food",
+        "food_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/food/food_item_10.svg",
+      "file": "elements/food/food_item_10.svg",
+      "files": [
+        {
+          "path": "elements/food/food_item_10.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_01",
+      "name": "Icons Prop 1",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_01.svg",
+      "file": "elements/icons/icons_item_01.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_01.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_02",
+      "name": "Icons Prop 2",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_02.svg",
+      "file": "elements/icons/icons_item_02.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_02.svg",
+          "size": 209,
+          "sha256": "641b477b6040fc4c2212f79b996324fbddaa0aff4459b2c95609d4065842f9c5"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_03",
+      "name": "Icons Prop 3",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_03.svg",
+      "file": "elements/icons/icons_item_03.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_03.svg",
+          "size": 177,
+          "sha256": "9c6f2590705d5adb5e72590bcba93b1261cf5c82310e5ecb02385591d0daf5a7"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_04",
+      "name": "Icons Prop 4",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_04.svg",
+      "file": "elements/icons/icons_item_04.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_04.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_05",
+      "name": "Icons Prop 5",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_05.svg",
+      "file": "elements/icons/icons_item_05.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_05.svg",
+          "size": 209,
+          "sha256": "45962cec10f9f67cd75d071c3935784c64c71f134125219643ea378a2ef7ebbf"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_06",
+      "name": "Icons Prop 6",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_06.svg",
+      "file": "elements/icons/icons_item_06.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_06.svg",
+          "size": 177,
+          "sha256": "bfc7a059f1b74f2ed17d08d5a1f8c28df5c7c0a732a263a2647d3b91aebb300b"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_07",
+      "name": "Icons Prop 7",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_07.svg",
+      "file": "elements/icons/icons_item_07.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_07.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_08",
+      "name": "Icons Prop 8",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_08.svg",
+      "file": "elements/icons/icons_item_08.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_08.svg",
+          "size": 209,
+          "sha256": "f0bf5cc7edfe43ba9bfaf101be3f20609f2d69ed3a9034bea274efb21804bbdb"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_09",
+      "name": "Icons Prop 9",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_09.svg",
+      "file": "elements/icons/icons_item_09.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_09.svg",
+          "size": 177,
+          "sha256": "9d25f657dd2115a5ddc0dfa9dcee3bf36b6e04daf392e77436730ff64d8f38b3"
+        }
+      ]
+    },
+    {
+      "id": "icons_item_10",
+      "name": "Icons Prop 10",
+      "category": "icons",
+      "tags": [
+        "icons",
+        "icons_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/icons/icons_item_10.svg",
+      "file": "elements/icons/icons_item_10.svg",
+      "files": [
+        {
+          "path": "elements/icons/icons_item_10.svg",
+          "size": 198,
+          "sha256": "805405b65bb621d7c514cb0481798ac675fc3348fc436eac5170e002ab17a2c9"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_01",
+      "name": "Indoor Prop 1",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_01.svg",
+      "file": "elements/indoor/indoor_item_01.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_01.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_02",
+      "name": "Indoor Prop 2",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_02.svg",
+      "file": "elements/indoor/indoor_item_02.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_02.svg",
+          "size": 209,
+          "sha256": "09dd01875b12157ec64e632fd1b5a8281eef5dbb07fe1cca40cc5066dbe077b7"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_03",
+      "name": "Indoor Prop 3",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_03.svg",
+      "file": "elements/indoor/indoor_item_03.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_03.svg",
+          "size": 177,
+          "sha256": "79568e569920601ddcfa15aff26605184b1e84804555395a13eea750083489de"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_04",
+      "name": "Indoor Prop 4",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_04.svg",
+      "file": "elements/indoor/indoor_item_04.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_04.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_05",
+      "name": "Indoor Prop 5",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_05.svg",
+      "file": "elements/indoor/indoor_item_05.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_05.svg",
+          "size": 209,
+          "sha256": "641b477b6040fc4c2212f79b996324fbddaa0aff4459b2c95609d4065842f9c5"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_06",
+      "name": "Indoor Prop 6",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_06.svg",
+      "file": "elements/indoor/indoor_item_06.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_06.svg",
+          "size": 177,
+          "sha256": "9c6f2590705d5adb5e72590bcba93b1261cf5c82310e5ecb02385591d0daf5a7"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_07",
+      "name": "Indoor Prop 7",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_07.svg",
+      "file": "elements/indoor/indoor_item_07.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_07.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_08",
+      "name": "Indoor Prop 8",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_08.svg",
+      "file": "elements/indoor/indoor_item_08.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_08.svg",
+          "size": 209,
+          "sha256": "45962cec10f9f67cd75d071c3935784c64c71f134125219643ea378a2ef7ebbf"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_09",
+      "name": "Indoor Prop 9",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_09.svg",
+      "file": "elements/indoor/indoor_item_09.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_09.svg",
+          "size": 177,
+          "sha256": "bfc7a059f1b74f2ed17d08d5a1f8c28df5c7c0a732a263a2647d3b91aebb300b"
+        }
+      ]
+    },
+    {
+      "id": "indoor_item_10",
+      "name": "Indoor Prop 10",
+      "category": "indoor",
+      "tags": [
+        "indoor",
+        "indoor_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/indoor/indoor_item_10.svg",
+      "file": "elements/indoor/indoor_item_10.svg",
+      "files": [
+        {
+          "path": "elements/indoor/indoor_item_10.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_01",
+      "name": "Nature Prop 1",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_01.svg",
+      "file": "elements/nature/nature_item_01.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_01.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_02",
+      "name": "Nature Prop 2",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_02.svg",
+      "file": "elements/nature/nature_item_02.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_02.svg",
+          "size": 209,
+          "sha256": "8aad07c705258df312fce009d63c4f291c4440a5833f9318023a321bf27dd05e"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_03",
+      "name": "Nature Prop 3",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_03.svg",
+      "file": "elements/nature/nature_item_03.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_03.svg",
+          "size": 177,
+          "sha256": "c6e5164360b0f85f2e6a237a33c994c267d1a2e409e0cd33c778c3c8d9bb5b8c"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_04",
+      "name": "Nature Prop 4",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_04.svg",
+      "file": "elements/nature/nature_item_04.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_04.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_05",
+      "name": "Nature Prop 5",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_05.svg",
+      "file": "elements/nature/nature_item_05.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_05.svg",
+          "size": 209,
+          "sha256": "09dd01875b12157ec64e632fd1b5a8281eef5dbb07fe1cca40cc5066dbe077b7"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_06",
+      "name": "Nature Prop 6",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_06.svg",
+      "file": "elements/nature/nature_item_06.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_06.svg",
+          "size": 177,
+          "sha256": "79568e569920601ddcfa15aff26605184b1e84804555395a13eea750083489de"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_07",
+      "name": "Nature Prop 7",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_07.svg",
+      "file": "elements/nature/nature_item_07.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_07.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_08",
+      "name": "Nature Prop 8",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_08.svg",
+      "file": "elements/nature/nature_item_08.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_08.svg",
+          "size": 209,
+          "sha256": "641b477b6040fc4c2212f79b996324fbddaa0aff4459b2c95609d4065842f9c5"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_09",
+      "name": "Nature Prop 9",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_09.svg",
+      "file": "elements/nature/nature_item_09.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_09.svg",
+          "size": 177,
+          "sha256": "9c6f2590705d5adb5e72590bcba93b1261cf5c82310e5ecb02385591d0daf5a7"
+        }
+      ]
+    },
+    {
+      "id": "nature_item_10",
+      "name": "Nature Prop 10",
+      "category": "nature",
+      "tags": [
+        "nature",
+        "nature_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/nature/nature_item_10.svg",
+      "file": "elements/nature/nature_item_10.svg",
+      "files": [
+        {
+          "path": "elements/nature/nature_item_10.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_01",
+      "name": "Shapes Prop 1",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_01.svg",
+      "file": "elements/shapes/shapes_item_01.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_01.svg",
+          "size": 198,
+          "sha256": "32ba41a3df5f69d24a1175019bed3784b8eebaae232f24c6d95023eb87864d3b"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_02",
+      "name": "Shapes Prop 2",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_02.svg",
+      "file": "elements/shapes/shapes_item_02.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_02.svg",
+          "size": 209,
+          "sha256": "50be59bea54e4b030fe5c3cfe0e7e2821f29e663d2480ef779e539caccbdac66"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_03",
+      "name": "Shapes Prop 3",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_03.svg",
+      "file": "elements/shapes/shapes_item_03.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_03.svg",
+          "size": 177,
+          "sha256": "a63441bbfca97569efb9ed59f4e9d0856cbf7915775366cee5b83f1a7e7ab670"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_04",
+      "name": "Shapes Prop 4",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_04.svg",
+      "file": "elements/shapes/shapes_item_04.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_04.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_05",
+      "name": "Shapes Prop 5",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_05.svg",
+      "file": "elements/shapes/shapes_item_05.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_05.svg",
+          "size": 209,
+          "sha256": "8aad07c705258df312fce009d63c4f291c4440a5833f9318023a321bf27dd05e"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_06",
+      "name": "Shapes Prop 6",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_06.svg",
+      "file": "elements/shapes/shapes_item_06.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_06.svg",
+          "size": 177,
+          "sha256": "c6e5164360b0f85f2e6a237a33c994c267d1a2e409e0cd33c778c3c8d9bb5b8c"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_07",
+      "name": "Shapes Prop 7",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_07.svg",
+      "file": "elements/shapes/shapes_item_07.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_07.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_08",
+      "name": "Shapes Prop 8",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_08.svg",
+      "file": "elements/shapes/shapes_item_08.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_08.svg",
+          "size": 209,
+          "sha256": "09dd01875b12157ec64e632fd1b5a8281eef5dbb07fe1cca40cc5066dbe077b7"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_09",
+      "name": "Shapes Prop 9",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_09.svg",
+      "file": "elements/shapes/shapes_item_09.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_09.svg",
+          "size": 177,
+          "sha256": "79568e569920601ddcfa15aff26605184b1e84804555395a13eea750083489de"
+        }
+      ]
+    },
+    {
+      "id": "shapes_item_10",
+      "name": "Shapes Prop 10",
+      "category": "shapes",
+      "tags": [
+        "shapes",
+        "shapes_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/shapes/shapes_item_10.svg",
+      "file": "elements/shapes/shapes_item_10.svg",
+      "files": [
+        {
+          "path": "elements/shapes/shapes_item_10.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_01",
+      "name": "Tech Prop 1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_01.svg",
+      "file": "elements/tech/tech_item_01.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_01.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_02",
+      "name": "Tech Prop 2",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_02.svg",
+      "file": "elements/tech/tech_item_02.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_02.svg",
+          "size": 209,
+          "sha256": "8aad07c705258df312fce009d63c4f291c4440a5833f9318023a321bf27dd05e"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_03",
+      "name": "Tech Prop 3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_03.svg",
+      "file": "elements/tech/tech_item_03.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_03.svg",
+          "size": 177,
+          "sha256": "c6e5164360b0f85f2e6a237a33c994c267d1a2e409e0cd33c778c3c8d9bb5b8c"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_04",
+      "name": "Tech Prop 4",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_04.svg",
+      "file": "elements/tech/tech_item_04.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_04.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_05",
+      "name": "Tech Prop 5",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_05.svg",
+      "file": "elements/tech/tech_item_05.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_05.svg",
+          "size": 209,
+          "sha256": "09dd01875b12157ec64e632fd1b5a8281eef5dbb07fe1cca40cc5066dbe077b7"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_06",
+      "name": "Tech Prop 6",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_06.svg",
+      "file": "elements/tech/tech_item_06.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_06.svg",
+          "size": 177,
+          "sha256": "79568e569920601ddcfa15aff26605184b1e84804555395a13eea750083489de"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_07",
+      "name": "Tech Prop 7",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_07.svg",
+      "file": "elements/tech/tech_item_07.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_07.svg",
+          "size": 198,
+          "sha256": "2b1c99552caaaf083d2299f6cae43f37f958298ea045b4c1277ef1096d832645"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_08",
+      "name": "Tech Prop 8",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_08.svg",
+      "file": "elements/tech/tech_item_08.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_08.svg",
+          "size": 209,
+          "sha256": "641b477b6040fc4c2212f79b996324fbddaa0aff4459b2c95609d4065842f9c5"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_09",
+      "name": "Tech Prop 9",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_09.svg",
+      "file": "elements/tech/tech_item_09.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_09.svg",
+          "size": 177,
+          "sha256": "9c6f2590705d5adb5e72590bcba93b1261cf5c82310e5ecb02385591d0daf5a7"
+        }
+      ]
+    },
+    {
+      "id": "tech_item_10",
+      "name": "Tech Prop 10",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "tech_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tech/tech_item_10.svg",
+      "file": "elements/tech/tech_item_10.svg",
+      "files": [
+        {
+          "path": "elements/tech/tech_item_10.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_01",
+      "name": "Tools Prop 1",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_01.svg",
+      "file": "elements/tools/tools_item_01.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_01.svg",
+          "size": 198,
+          "sha256": "423480927fb492a952e4cfdb236ce6fee6363fef1ad2e07a07120688047dbcbe"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_02",
+      "name": "Tools Prop 2",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_02.svg",
+      "file": "elements/tools/tools_item_02.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_02.svg",
+          "size": 209,
+          "sha256": "45962cec10f9f67cd75d071c3935784c64c71f134125219643ea378a2ef7ebbf"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_03",
+      "name": "Tools Prop 3",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_03.svg",
+      "file": "elements/tools/tools_item_03.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_03.svg",
+          "size": 177,
+          "sha256": "bfc7a059f1b74f2ed17d08d5a1f8c28df5c7c0a732a263a2647d3b91aebb300b"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_04",
+      "name": "Tools Prop 4",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_04.svg",
+      "file": "elements/tools/tools_item_04.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_04.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_05",
+      "name": "Tools Prop 5",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_05.svg",
+      "file": "elements/tools/tools_item_05.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_05.svg",
+          "size": 209,
+          "sha256": "f0bf5cc7edfe43ba9bfaf101be3f20609f2d69ed3a9034bea274efb21804bbdb"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_06",
+      "name": "Tools Prop 6",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_06.svg",
+      "file": "elements/tools/tools_item_06.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_06.svg",
+          "size": 177,
+          "sha256": "9d25f657dd2115a5ddc0dfa9dcee3bf36b6e04daf392e77436730ff64d8f38b3"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_07",
+      "name": "Tools Prop 7",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_07.svg",
+      "file": "elements/tools/tools_item_07.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_07.svg",
+          "size": 198,
+          "sha256": "805405b65bb621d7c514cb0481798ac675fc3348fc436eac5170e002ab17a2c9"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_08",
+      "name": "Tools Prop 8",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_08.svg",
+      "file": "elements/tools/tools_item_08.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_08.svg",
+          "size": 209,
+          "sha256": "1630de5c1268c3cd3f087a37f2602acb27b9bda48a18ce7ce7079312285b7718"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_09",
+      "name": "Tools Prop 9",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_09.svg",
+      "file": "elements/tools/tools_item_09.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_09.svg",
+          "size": 177,
+          "sha256": "235cd6c7f4743c0970a26be02c0cc3ba646a553aae621cbc78dc9b6319f26cc8"
+        }
+      ]
+    },
+    {
+      "id": "tools_item_10",
+      "name": "Tools Prop 10",
+      "category": "tools",
+      "tags": [
+        "tools",
+        "tools_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/tools/tools_item_10.svg",
+      "file": "elements/tools/tools_item_10.svg",
+      "files": [
+        {
+          "path": "elements/tools/tools_item_10.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_01",
+      "name": "Vehicles Prop 1",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_01.svg",
+      "file": "elements/vehicles/vehicles_item_01.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_01.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_02",
+      "name": "Vehicles Prop 2",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_02.svg",
+      "file": "elements/vehicles/vehicles_item_02.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_02.svg",
+          "size": 209,
+          "sha256": "191e9bf36418b87671524d6a8fdf2b3fec2d49572779bff33f7cf192eb0c1dc3"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_03",
+      "name": "Vehicles Prop 3",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_03.svg",
+      "file": "elements/vehicles/vehicles_item_03.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_03.svg",
+          "size": 177,
+          "sha256": "1c4d1b71904cc6a334e6b44a25705d0ee8efa7a7ec9b7c3f1a597d63a977e4b2"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_04",
+      "name": "Vehicles Prop 4",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_04.svg",
+      "file": "elements/vehicles/vehicles_item_04.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_04.svg",
+          "size": 198,
+          "sha256": "32ba41a3df5f69d24a1175019bed3784b8eebaae232f24c6d95023eb87864d3b"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_05",
+      "name": "Vehicles Prop 5",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_05.svg",
+      "file": "elements/vehicles/vehicles_item_05.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_05.svg",
+          "size": 209,
+          "sha256": "50be59bea54e4b030fe5c3cfe0e7e2821f29e663d2480ef779e539caccbdac66"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_06",
+      "name": "Vehicles Prop 6",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_06.svg",
+      "file": "elements/vehicles/vehicles_item_06.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_06.svg",
+          "size": 177,
+          "sha256": "a63441bbfca97569efb9ed59f4e9d0856cbf7915775366cee5b83f1a7e7ab670"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_07",
+      "name": "Vehicles Prop 7",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_07.svg",
+      "file": "elements/vehicles/vehicles_item_07.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_07.svg",
+          "size": 198,
+          "sha256": "777cee0e0ed31de873c6ee36a6afbadc2f9564cef40a88801f4935fcaeab0a5e"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_08",
+      "name": "Vehicles Prop 8",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_08.svg",
+      "file": "elements/vehicles/vehicles_item_08.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_08.svg",
+          "size": 209,
+          "sha256": "8aad07c705258df312fce009d63c4f291c4440a5833f9318023a321bf27dd05e"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_09",
+      "name": "Vehicles Prop 9",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_09.svg",
+      "file": "elements/vehicles/vehicles_item_09.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_09.svg",
+          "size": 177,
+          "sha256": "c6e5164360b0f85f2e6a237a33c994c267d1a2e409e0cd33c778c3c8d9bb5b8c"
+        }
+      ]
+    },
+    {
+      "id": "vehicles_item_10",
+      "name": "Vehicles Prop 10",
+      "category": "vehicles",
+      "tags": [
+        "vehicles",
+        "vehicles_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": false,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/vehicles_item_10.svg",
+      "file": "elements/vehicles/vehicles_item_10.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/vehicles_item_10.svg",
+          "size": 198,
+          "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_01",
+      "name": "Workplaces Prop 1",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_01",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_01.svg",
+      "file": "elements/workplaces/workplaces_item_01.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_01.svg",
+          "size": 198,
+          "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_02",
+      "name": "Workplaces Prop 2",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_02",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_02.svg",
+      "file": "elements/workplaces/workplaces_item_02.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_02.svg",
+          "size": 209,
+          "sha256": "f0bf5cc7edfe43ba9bfaf101be3f20609f2d69ed3a9034bea274efb21804bbdb"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_03",
+      "name": "Workplaces Prop 3",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_03",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_03.svg",
+      "file": "elements/workplaces/workplaces_item_03.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_03.svg",
+          "size": 177,
+          "sha256": "9d25f657dd2115a5ddc0dfa9dcee3bf36b6e04daf392e77436730ff64d8f38b3"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_04",
+      "name": "Workplaces Prop 4",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_04",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_04.svg",
+      "file": "elements/workplaces/workplaces_item_04.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_04.svg",
+          "size": 198,
+          "sha256": "805405b65bb621d7c514cb0481798ac675fc3348fc436eac5170e002ab17a2c9"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_05",
+      "name": "Workplaces Prop 5",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_05",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_05.svg",
+      "file": "elements/workplaces/workplaces_item_05.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_05.svg",
+          "size": 209,
+          "sha256": "1630de5c1268c3cd3f087a37f2602acb27b9bda48a18ce7ce7079312285b7718"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_06",
+      "name": "Workplaces Prop 6",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_06",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_06.svg",
+      "file": "elements/workplaces/workplaces_item_06.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_06.svg",
+          "size": 177,
+          "sha256": "235cd6c7f4743c0970a26be02c0cc3ba646a553aae621cbc78dc9b6319f26cc8"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_07",
+      "name": "Workplaces Prop 7",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_07",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_07.svg",
+      "file": "elements/workplaces/workplaces_item_07.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_07.svg",
+          "size": 198,
+          "sha256": "7968a51f0650b8c6767a6ec796d4e06c006d55c44eb8e391fca5d9701b6f0967"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_08",
+      "name": "Workplaces Prop 8",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_08",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_08.svg",
+      "file": "elements/workplaces/workplaces_item_08.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_08.svg",
+          "size": 209,
+          "sha256": "191e9bf36418b87671524d6a8fdf2b3fec2d49572779bff33f7cf192eb0c1dc3"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_09",
+      "name": "Workplaces Prop 9",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_09",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_09.svg",
+      "file": "elements/workplaces/workplaces_item_09.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_09.svg",
+          "size": 177,
+          "sha256": "1c4d1b71904cc6a334e6b44a25705d0ee8efa7a7ec9b7c3f1a597d63a977e4b2"
+        }
+      ]
+    },
+    {
+      "id": "workplaces_item_10",
+      "name": "Workplaces Prop 10",
+      "category": "workplaces",
+      "tags": [
+        "workplaces",
+        "workplaces_item_10",
+        "flat vector",
+        "cartoon",
+        "prop",
+        "element",
+        "explainer",
+        "vidcast",
+        "asset",
+        "sticker"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/workplaces_item_10.svg",
+      "file": "elements/workplaces/workplaces_item_10.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/workplaces_item_10.svg",
+          "size": 198,
+          "sha256": "32ba41a3df5f69d24a1175019bed3784b8eebaae232f24c6d95023eb87864d3b"
+        }
+      ]
+    }
+  ]
+}

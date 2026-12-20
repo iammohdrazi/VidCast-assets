@@ -1,0 +1,14 @@
+{
+  "name": "vidcast-assets",
+  "version": "1.0.0",
+  "description": "On-demand content repository, procedural asset generators, and project website for VidCast.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "status": "node scripts/status.mjs",
+    "generate": "node scripts/generate/index.mjs",
+    "validate": "node scripts/validate-assets.mjs",
+    "index": "node scripts/build-asset-index.mjs",
+    "publish": "node scripts/publish.mjs"
+  }
+}

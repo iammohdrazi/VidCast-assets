@@ -1,0 +1,24 @@
+{
+  "id": "vehicles_item_07",
+  "name": "Vehicles Prop 7",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": false,
+  "isVehicle": true,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "vehicles",
+    "vehicles_item_07",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

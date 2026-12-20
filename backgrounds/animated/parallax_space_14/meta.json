@@ -1,0 +1,51 @@
+{
+  "id": "parallax_space_14",
+  "name": "Parallax Space 14",
+  "category": "space",
+  "weather": "snow",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "sky",
+      "file": "backgrounds/animated/parallax_space_14/sky.svg",
+      "scrollRatio": 0.08,
+      "tileX": true
+    },
+    {
+      "id": "far",
+      "file": "backgrounds/animated/parallax_space_14/far.svg",
+      "scrollRatio": 0.25,
+      "tileX": true
+    },
+    {
+      "id": "mid",
+      "file": "backgrounds/animated/parallax_space_14/mid.svg",
+      "scrollRatio": 0.55,
+      "tileX": true
+    },
+    {
+      "id": "near",
+      "file": "backgrounds/animated/parallax_space_14/near.svg",
+      "scrollRatio": 0.85,
+      "tileX": true
+    },
+    {
+      "id": "ground",
+      "file": "backgrounds/animated/parallax_space_14/ground.svg",
+      "scrollRatio": 1,
+      "tileX": true
+    }
+  ],
+  "tags": [
+    "space",
+    "parallax",
+    "animated",
+    "background",
+    "side-scrolling",
+    "seamless",
+    "flat vector",
+    "cartoon",
+    "explainer",
+    "vidcast"
+  ]
+}

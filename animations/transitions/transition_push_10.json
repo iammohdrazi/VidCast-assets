@@ -1,0 +1,7 @@
+{
+  "id": "transition_push_10",
+  "name": "push 10",
+  "duration": 0.4,
+  "easing": "easeInOutCubic",
+  "effect": "push"
+}

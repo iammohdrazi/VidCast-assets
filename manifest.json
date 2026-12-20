@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentVersion": "1.0.0",
+  "generatedAt": "2026-12-20T07:45:52.485Z",
+  "license": "VidCast Assets License v1.0",
+  "counts": {
+    "characters": 60,
+    "elements": 120,
+    "backgrounds": 60,
+    "characterAnimations": 80,
+    "elementAnimations": 60,
+    "transitions": 25,
+    "audio": 100
+  },
+  "corePack": [
+    {
+      "path": "catalog/characters.json",
+      "size": 207410,
+      "sha256": "ee84a2af47cad6477ba92f98c2f0f489df4672615e8b6ac12fb43d579f202bf8"
+    },
+    {
+      "path": "catalog/elements.json",
+      "size": 104790,
+      "sha256": "c9c70ba98d42e21aa12a34e428a8a4cf84e16fe60e880af93f1e99f9ee5ccb36"
+    },
+    {
+      "path": "catalog/backgrounds.json",
+      "size": 94549,
+      "sha256": "9bc776d30b15e31a8e05fa37d45ff47722dd216ebb3bc368639234cd3a2e9acb"
+    },
+    {
+      "path": "catalog/animations.json",
+      "size": 45687,
+      "sha256": "6e20c6bf5ecc6f2242164a4429c1fb0132c585eeb206509e6994b192cf79bc59"
+    },
+    {
+      "path": "catalog/transitions.json",
+      "size": 7389,
+      "sha256": "105879f54f0409b9e544b9bdfedd2f59f146e5399fce294f61545ab1d82406b7"
+    },
+    {
+      "path": "catalog/audio.json",
+      "size": 46538,
+      "sha256": "d7575bb95d4c6fb1295e5d6fde6b8582cdeb7c80d9b7cc0c75765f6e632c7960"
+    }
+  ]
+}

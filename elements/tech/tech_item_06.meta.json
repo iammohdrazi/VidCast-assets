@@ -1,0 +1,24 @@
+{
+  "id": "tech_item_06",
+  "name": "Tech Prop 6",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "tech",
+    "tech_item_06",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

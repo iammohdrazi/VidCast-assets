@@ -1,0 +1,24 @@
+{
+  "id": "city_item_04",
+  "name": "City Prop 4",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "city",
+    "city_item_04",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

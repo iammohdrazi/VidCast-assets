@@ -1,0 +1,51 @@
+{
+  "id": "parallax_factory_11",
+  "name": "Parallax Factory 11",
+  "category": "factory",
+  "weather": "none",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "sky",
+      "file": "backgrounds/animated/parallax_factory_11/sky.svg",
+      "scrollRatio": 0.08,
+      "tileX": true
+    },
+    {
+      "id": "far",
+      "file": "backgrounds/animated/parallax_factory_11/far.svg",
+      "scrollRatio": 0.25,
+      "tileX": true
+    },
+    {
+      "id": "mid",
+      "file": "backgrounds/animated/parallax_factory_11/mid.svg",
+      "scrollRatio": 0.55,
+      "tileX": true
+    },
+    {
+      "id": "near",
+      "file": "backgrounds/animated/parallax_factory_11/near.svg",
+      "scrollRatio": 0.85,
+      "tileX": true
+    },
+    {
+      "id": "ground",
+      "file": "backgrounds/animated/parallax_factory_11/ground.svg",
+      "scrollRatio": 1,
+      "tileX": true
+    }
+  ],
+  "tags": [
+    "factory",
+    "parallax",
+    "animated",
+    "background",
+    "side-scrolling",
+    "seamless",
+    "flat vector",
+    "cartoon",
+    "explainer",
+    "vidcast"
+  ]
+}

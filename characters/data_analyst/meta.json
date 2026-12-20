@@ -1,0 +1,70 @@
+{
+  "id": "data_analyst",
+  "name": "Data Analyst",
+  "category": "Tech",
+  "version": "1.0.0",
+  "tags": [
+    "data_analyst",
+    "data analyst",
+    "tech",
+    "chart",
+    "cartoon",
+    "flat vector",
+    "profession",
+    "character",
+    "animated",
+    "explainer"
+  ],
+  "variants": [
+    {
+      "id": "variant_1",
+      "name": "Style 1",
+      "file": "characters/data_analyst/variants/variant_1.svg",
+      "colors": {
+        "torso": "#16A34A",
+        "pants": "#334155",
+        "accent": "#FEF3C7"
+      }
+    },
+    {
+      "id": "variant_2",
+      "name": "Style 2",
+      "file": "characters/data_analyst/variants/variant_2.svg",
+      "colors": {
+        "torso": "#EF4444",
+        "pants": "#1E293B",
+        "accent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "variant_3",
+      "name": "Style 3",
+      "file": "characters/data_analyst/variants/variant_3.svg",
+      "colors": {
+        "torso": "#8B5CF6",
+        "pants": "#312E81",
+        "accent": "#DDD6FE"
+      }
+    },
+    {
+      "id": "variant_4",
+      "name": "Style 4",
+      "file": "characters/data_analyst/variants/variant_4.svg",
+      "colors": {
+        "torso": "#F97316",
+        "pants": "#1E3A8A",
+        "accent": "#A3E635"
+      }
+    },
+    {
+      "id": "variant_5",
+      "name": "Style 5",
+      "file": "characters/data_analyst/variants/variant_5.svg",
+      "colors": {
+        "torso": "#3B82F6",
+        "pants": "#1E293B",
+        "accent": "#FACC15"
+      }
+    }
+  ]
+}

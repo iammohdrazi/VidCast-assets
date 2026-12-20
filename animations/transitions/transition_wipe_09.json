@@ -1,0 +1,7 @@
+{
+  "id": "transition_wipe_09",
+  "name": "wipe 9",
+  "duration": 1,
+  "easing": "easeInOutCubic",
+  "effect": "wipe"
+}

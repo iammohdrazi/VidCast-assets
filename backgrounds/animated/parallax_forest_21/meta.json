@@ -1,0 +1,51 @@
+{
+  "id": "parallax_forest_21",
+  "name": "Parallax Forest 21",
+  "category": "forest",
+  "weather": "snow",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "sky",
+      "file": "backgrounds/animated/parallax_forest_21/sky.svg",
+      "scrollRatio": 0.08,
+      "tileX": true
+    },
+    {
+      "id": "far",
+      "file": "backgrounds/animated/parallax_forest_21/far.svg",
+      "scrollRatio": 0.25,
+      "tileX": true
+    },
+    {
+      "id": "mid",
+      "file": "backgrounds/animated/parallax_forest_21/mid.svg",
+      "scrollRatio": 0.55,
+      "tileX": true
+    },
+    {
+      "id": "near",
+      "file": "backgrounds/animated/parallax_forest_21/near.svg",
+      "scrollRatio": 0.85,
+      "tileX": true
+    },
+    {
+      "id": "ground",
+      "file": "backgrounds/animated/parallax_forest_21/ground.svg",
+      "scrollRatio": 1,
+      "tileX": true
+    }
+  ],
+  "tags": [
+    "forest",
+    "parallax",
+    "animated",
+    "background",
+    "side-scrolling",
+    "seamless",
+    "flat vector",
+    "cartoon",
+    "explainer",
+    "vidcast"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "version": "1.0.0",
+  "count": 25,
+  "items": [
+    {
+      "id": "transition_cross_dissolve_01",
+      "name": "cross dissolve 1",
+      "duration": 0.55,
+      "effect": "cross_dissolve",
+      "file": "animations/transitions/transition_cross_dissolve_01.json",
+      "size": 153,
+      "sha256": "7d461504c46a614f0f79e573daa1dbd3caebf09fa213fba8a027c45956002e69"
+    },
+    {
+      "id": "transition_cross_dissolve_07",
+      "name": "cross dissolve 7",
+      "duration": 0.7,
+      "effect": "cross_dissolve",
+      "file": "animations/transitions/transition_cross_dissolve_07.json",
+      "size": 152,
+      "sha256": "79a1091a21cee825df5fd70b75406ab5046131702e0c0f8d1c2c3ae326b9b706"
+    },
+    {
+      "id": "transition_cross_dissolve_13",
+      "name": "cross dissolve 13",
+      "duration": 0.85,
+      "effect": "cross_dissolve",
+      "file": "animations/transitions/transition_cross_dissolve_13.json",
+      "size": 154,
+      "sha256": "0e0004532eff9d6bb7e8a83590dda9137888178ed830c402491e28dc530d65a1"
+    },
+    {
+      "id": "transition_cross_dissolve_19",
+      "name": "cross dissolve 19",
+      "duration": 1,
+      "effect": "cross_dissolve",
+      "file": "animations/transitions/transition_cross_dissolve_19.json",
+      "size": 151,
+      "sha256": "f6612ad5643bc66eaad7e3fb2362a24822667c0b83fca3458e51dd444c261b4f"
+    },
+    {
+      "id": "transition_cross_dissolve_25",
+      "name": "cross dissolve 25",
+      "duration": 0.4,
+      "effect": "cross_dissolve",
+      "file": "animations/transitions/transition_cross_dissolve_25.json",
+      "size": 153,
+      "sha256": "f5ed1b14953eca0b8d14c8a6a47cd7b6f08ad62d4d5e750cdcbabf479948add4"
+    },
+    {
+      "id": "transition_fade_06",
+      "name": "fade 6",
+      "duration": 0.55,
+      "effect": "fade",
+      "file": "animations/transitions/transition_fade_06.json",
+      "size": 123,
+      "sha256": "edfd97fae3fc4b0bfcf59d4c7ad48becbcf27c5981bcc55b5efda3abd7126bff"
+    },
+    {
+      "id": "transition_fade_12",
+      "name": "fade 12",
+      "duration": 0.7,
+      "effect": "fade",
+      "file": "animations/transitions/transition_fade_12.json",
+      "size": 123,
+      "sha256": "3e9bf64a42c7a4cbeba0c7bc141f8d7c155e4c10eac728c7eebf8df0df7d2109"
+    },
+    {
+      "id": "transition_fade_18",
+      "name": "fade 18",
+      "duration": 0.85,
+      "effect": "fade",
+      "file": "animations/transitions/transition_fade_18.json",
+      "size": 124,
+      "sha256": "c059140958337713a1b94b71da0319fab109bff767be8e5cd097a2bb5c1e120a"
+    },
+    {
+      "id": "transition_fade_24",
+      "name": "fade 24",
+      "duration": 1,
+      "effect": "fade",
+      "file": "animations/transitions/transition_fade_24.json",
+      "size": 121,
+      "sha256": "80c353b3dbcb5406bceafff057863be9b4fd41d42d3e964ba47e58a5b826399f"
+    },
+    {
+      "id": "transition_push_04",
+      "name": "push 4",
+      "duration": 1,
+      "effect": "push",
+      "file": "animations/transitions/transition_push_04.json",
+      "size": 120,
+      "sha256": "bcd143b89ed429ca2c8c30357d562759e23b47d15973f4cb8e359a27b73a48b9"
+    },
+    {
+      "id": "transition_push_10",
+      "name": "push 10",
+      "duration": 0.4,
+      "effect": "push",
+      "file": "animations/transitions/transition_push_10.json",
+      "size": 123,
+      "sha256": "fabc292892c22990828e9c3da1550fdd602423ee05c6020934ab9e601545d776"
+    },
+    {
+      "id": "transition_push_16",
+      "name": "push 16",
+      "duration": 0.55,
+      "effect": "push",
+      "file": "animations/transitions/transition_push_16.json",
+      "size": 124,
+      "sha256": "1bb0d999e72b2659e4c55511c15aed5eea1bfb48379497e0263ebc227f3a078d"
+    },
+    {
+      "id": "transition_push_22",
+      "name": "push 22",
+      "duration": 0.7,
+      "effect": "push",
+      "file": "animations/transitions/transition_push_22.json",
+      "size": 123,
+      "sha256": "f64a506d57bcf5fcbaabc991a792e48e87d9690a051a3916a3a24c4417393dc2"
+    },
+    {
+      "id": "transition_slide_02",
+      "name": "slide 2",
+      "duration": 0.7,
+      "effect": "slide",
+      "file": "animations/transitions/transition_slide_02.json",
+      "size": 125,
+      "sha256": "a268ace3ef80bd38449046273dc06eee02d6941f32f4c7eb36acc3569b7050d3"
+    },
+    {
+      "id": "transition_slide_08",
+      "name": "slide 8",
+      "duration": 0.85,
+      "effect": "slide",
+      "file": "animations/transitions/transition_slide_08.json",
+      "size": 126,
+      "sha256": "1bbd0bae418a4aa19f4b19937f0352eef06e5f6159b465afca789f740924a707"
+    },
+    {
+      "id": "transition_slide_14",
+      "name": "slide 14",
+      "duration": 1,
+      "effect": "slide",
+      "file": "animations/transitions/transition_slide_14.json",
+      "size": 124,
+      "sha256": "208288602459627494eb903fda1d5f4edc31a91e91610db169248728e8abebe6"
+    },
+    {
+      "id": "transition_slide_20",
+      "name": "slide 20",
+      "duration": 0.4,
+      "effect": "slide",
+      "file": "animations/transitions/transition_slide_20.json",
+      "size": 126,
+      "sha256": "d1bbb5b55e57755fcaef2239ad117ea0830457955ef3f72df89cdf75cd4f4a8b"
+    },
+    {
+      "id": "transition_wipe_03",
+      "name": "wipe 3",
+      "duration": 0.85,
+      "effect": "wipe",
+      "file": "animations/transitions/transition_wipe_03.json",
+      "size": 123,
+      "sha256": "0f370366209fc84d9dafc1e5d48b29bcfd24a438e074d2d3587567322301dfce"
+    },
+    {
+      "id": "transition_wipe_09",
+      "name": "wipe 9",
+      "duration": 1,
+      "effect": "wipe",
+      "file": "animations/transitions/transition_wipe_09.json",
+      "size": 120,
+      "sha256": "a37d54a75aad306780f67d72001a41172d76b3ac20df0951968ad5903e7249bd"
+    },
+    {
+      "id": "transition_wipe_15",
+      "name": "wipe 15",
+      "duration": 0.4,
+      "effect": "wipe",
+      "file": "animations/transitions/transition_wipe_15.json",
+      "size": 123,
+      "sha256": "6b578885570bee52740ec6f93531a1cf29683bf55c035aa8e48a65cedb7d5629"
+    },
+    {
+      "id": "transition_wipe_21",
+      "name": "wipe 21",
+      "duration": 0.55,
+      "effect": "wipe",
+      "file": "animations/transitions/transition_wipe_21.json",
+      "size": 124,
+      "sha256": "fb62b63719cff472c88731a461406283c2a605c2f727a0bee7617110b8022121"
+    },
+    {
+      "id": "transition_zoom_05",
+      "name": "zoom 5",
+      "duration": 0.4,
+      "effect": "zoom",
+      "file": "animations/transitions/transition_zoom_05.json",
+      "size": 122,
+      "sha256": "d63b626e7d98c78bf400be495538fdba6297e9498885ae52624276085545ff29"
+    },
+    {
+      "id": "transition_zoom_11",
+      "name": "zoom 11",
+      "duration": 0.55,
+      "effect": "zoom",
+      "file": "animations/transitions/transition_zoom_11.json",
+      "size": 124,
+      "sha256": "b5d87d8716e2cc0dde0a94cd1552cd6d42fb6b7dc83f657a4eae7b3f32bc7194"
+    },
+    {
+      "id": "transition_zoom_17",
+      "name": "zoom 17",
+      "duration": 0.7,
+      "effect": "zoom",
+      "file": "animations/transitions/transition_zoom_17.json",
+      "size": 123,
+      "sha256": "dd861bf8bdb82deb1c78b80cb0d0aa33a64593076bdd7ecbfd6d2e182769bc21"
+    },
+    {
+      "id": "transition_zoom_23",
+      "name": "zoom 23",
+      "duration": 0.85,
+      "effect": "zoom",
+      "file": "animations/transitions/transition_zoom_23.json",
+      "size": 124,
+      "sha256": "3c535962daacc6d6b5170120780bae91f5300f38f8a3c7e4813582b5b71c7ac0"
+    }
+  ]
+}

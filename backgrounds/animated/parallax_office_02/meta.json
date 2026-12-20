@@ -1,0 +1,51 @@
+{
+  "id": "parallax_office_02",
+  "name": "Parallax Office 2",
+  "category": "office",
+  "weather": "none",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "sky",
+      "file": "backgrounds/animated/parallax_office_02/sky.svg",
+      "scrollRatio": 0.08,
+      "tileX": true
+    },
+    {
+      "id": "far",
+      "file": "backgrounds/animated/parallax_office_02/far.svg",
+      "scrollRatio": 0.25,
+      "tileX": true
+    },
+    {
+      "id": "mid",
+      "file": "backgrounds/animated/parallax_office_02/mid.svg",
+      "scrollRatio": 0.55,
+      "tileX": true
+    },
+    {
+      "id": "near",
+      "file": "backgrounds/animated/parallax_office_02/near.svg",
+      "scrollRatio": 0.85,
+      "tileX": true
+    },
+    {
+      "id": "ground",
+      "file": "backgrounds/animated/parallax_office_02/ground.svg",
+      "scrollRatio": 1,
+      "tileX": true
+    }
+  ],
+  "tags": [
+    "office",
+    "parallax",
+    "animated",
+    "background",
+    "side-scrolling",
+    "seamless",
+    "flat vector",
+    "cartoon",
+    "explainer",
+    "vidcast"
+  ]
+}

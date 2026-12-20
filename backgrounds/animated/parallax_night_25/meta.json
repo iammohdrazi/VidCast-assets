@@ -1,0 +1,51 @@
+{
+  "id": "parallax_night_25",
+  "name": "Parallax Night 25",
+  "category": "night",
+  "weather": "rain",
+  "version": "1.0.0",
+  "layers": [
+    {
+      "id": "sky",
+      "file": "backgrounds/animated/parallax_night_25/sky.svg",
+      "scrollRatio": 0.08,
+      "tileX": true
+    },
+    {
+      "id": "far",
+      "file": "backgrounds/animated/parallax_night_25/far.svg",
+      "scrollRatio": 0.25,
+      "tileX": true
+    },
+    {
+      "id": "mid",
+      "file": "backgrounds/animated/parallax_night_25/mid.svg",
+      "scrollRatio": 0.55,
+      "tileX": true
+    },
+    {
+      "id": "near",
+      "file": "backgrounds/animated/parallax_night_25/near.svg",
+      "scrollRatio": 0.85,
+      "tileX": true
+    },
+    {
+      "id": "ground",
+      "file": "backgrounds/animated/parallax_night_25/ground.svg",
+      "scrollRatio": 1,
+      "tileX": true
+    }
+  ],
+  "tags": [
+    "night",
+    "parallax",
+    "animated",
+    "background",
+    "side-scrolling",
+    "seamless",
+    "flat vector",
+    "cartoon",
+    "explainer",
+    "vidcast"
+  ]
+}

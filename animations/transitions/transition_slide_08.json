@@ -1,0 +1,7 @@
+{
+  "id": "transition_slide_08",
+  "name": "slide 8",
+  "duration": 0.85,
+  "easing": "easeInOutCubic",
+  "effect": "slide"
+}

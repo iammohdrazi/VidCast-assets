@@ -1,0 +1,7 @@
+{
+  "id": "transition_zoom_11",
+  "name": "zoom 11",
+  "duration": 0.55,
+  "easing": "easeInOutCubic",
+  "effect": "zoom"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "workplaces_item_02",
+  "name": "Workplaces Prop 2",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "workplaces",
+    "workplaces_item_02",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

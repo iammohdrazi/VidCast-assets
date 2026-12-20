@@ -1,0 +1,30 @@
+{
+  "id": "el_anim_15",
+  "name": "Element Motion 15",
+  "duration": 2,
+  "loop": false,
+  "easing": "easeOutBack",
+  "keyframes": [
+    {
+      "time": 0,
+      "opacity": 0,
+      "scale": 1,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    {
+      "time": 0.5,
+      "opacity": 1,
+      "scale": 1.08,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    {
+      "time": 1,
+      "opacity": 1,
+      "scale": 1,
+      "offsetY": 0,
+      "rotation": 0
+    }
+  ]
+}

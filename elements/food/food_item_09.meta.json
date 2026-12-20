@@ -1,0 +1,24 @@
+{
+  "id": "food_item_09",
+  "name": "Food Prop 9",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "food",
+    "food_item_09",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

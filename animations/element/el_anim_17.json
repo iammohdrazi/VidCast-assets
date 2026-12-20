@@ -1,0 +1,30 @@
+{
+  "id": "el_anim_17",
+  "name": "Element Motion 17",
+  "duration": 1.2000000000000002,
+  "loop": false,
+  "easing": "easeInOutSine",
+  "keyframes": [
+    {
+      "time": 0,
+      "opacity": 1,
+      "scale": 1,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    {
+      "time": 0.5,
+      "opacity": 1,
+      "scale": 1.08,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    {
+      "time": 1,
+      "opacity": 1,
+      "scale": 1,
+      "offsetY": 0,
+      "rotation": 0
+    }
+  ]
+}

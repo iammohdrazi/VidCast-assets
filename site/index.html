@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VidCast — Animated Explainer Video Studio for Windows</title>
+    <meta
+      name="description"
+      content="Build polished animated explainer videos from ready-made cartoon characters, props, and parallax backgrounds on Windows. Free, offline-capable, on-demand assets."
+    />
+    <meta property="og:title" content="VidCast — Animated Explainer Video Studio" />
+    <meta
+      property="og:description"
+      content="Create animated cartoon videos without drawing or filming. Download assets on demand."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./assets/favicon.ico" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#top">
+          <img src="./assets/logo.png" alt="VidCast logo" width="32" height="32" />
+          <span>VidCast</span>
+        </a>
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#browser">Asset Browser</a>
+          <a href="#install">Install Guide</a>
+          <a href="#faq">FAQ</a>
+          <button id="theme-toggle" class="btn-outline" type="button" aria-label="Toggle theme">
+            Theme
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <img class="hero-logo" src="./assets/logo.png" alt="VidCast" width="84" height="84" />
+        <h1>Animated explainer videos, made effortlessly.</h1>
+        <p class="subtitle">
+          A fast Windows desktop studio with flat-vector cartoon characters, parallax backgrounds,
+          walk-cycle sync, and FFmpeg MP4 export. No drawing, no filming, no accounts.
+        </p>
+        <div class="hero-actions">
+          <a
+            id="download-btn"
+            class="btn-primary"
+            href="https://github.com/iammohdrazi/VidCast/releases/latest"
+            target="_blank"
+            rel="noopener"
+          >
+            Download for Windows
+          </a>
+          <span id="version-badge" class="pill">Latest release</span>
+        </div>
+        <p class="tiny-note">
+          Windows 10/11 (x64) · Installer contains no bundled art; assets download on demand from
+          GitHub Releases.
+        </p>
+      </section>
+
+      <section id="features" class="section container">
+        <h2>Why VidCast?</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>On-Demand Library</h3>
+            <p>
+              Browse hundreds of characters, elements, parallax backgrounds, animations, and SFX.
+              Download only what you use—verified with SHA-256.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Walk / Parallax Sync</h3>
+            <p>
+              When a character walks or runs, ground elements and multi-layer parallax backgrounds
+              scroll deterministically at exact stride speed.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Crisp MP4 Export</h3>
+            <p>
+              Deterministic frame-by-frame rendering streamed to FFmpeg at 720p, 1080p, or 4K
+              (24/30/60 fps) with progress and cancel support.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section container">
+        <h2>How it works in 4 steps</h2>
+        <div class="grid-4">
+          <div class="card"><strong>1. Install</strong><p>Pick your install folder (per-user, no Admin needed).</p></div>
+          <div class="card"><strong>2. Prepare</strong><p>First launch downloads the tiny catalog index only.</p></div>
+          <div class="card"><strong>3. Create</strong><p>Download items on demand, animate on the timeline.</p></div>
+          <div class="card"><strong>4. Export</strong><p>Render a polished MP4 ready for YouTube or Shorts.</p></div>
+        </div>
+      </section>
+
+      <section id="browser" class="section container">
+        <h2>Asset Browser (View Only)</h2>
+        <div class="browser-controls">
+          <input id="asset-search" type="search" placeholder="Search characters, elements, backgrounds..." />
+          <select id="asset-category">
+            <option value="characters">Characters</option>
+            <option value="elements">Elements</option>
+            <option value="backgrounds">Backgrounds</option>
+            <option value="audio">Audio</option>
+          </select>
+        </div>
+        <div id="asset-grid" class="asset-grid">
+          <p class="tiny-note">Loading catalog...</p>
+        </div>
+      </section>
+
+      <section id="install" class="section container">
+        <h2>Install Guide &amp; SmartScreen Note</h2>
+        <div class="card">
+          <p>
+            Download <code>VidCast-Setup-X.Y.Z.exe</code> from the latest GitHub Release and run
+            the setup wizard to choose your installation directory. All downloaded assets live
+            inside <code>&lt;installDir&gt;\data\</code>.
+          </p>
+          <p style="margin-top: 10px">
+            <strong>Windows SmartScreen note:</strong> Because community builds are unsigned,
+            Windows may show "Windows protected your PC". Click <em>More info</em> →
+            <em>Run anyway</em> to proceed.
+          </p>
+        </div>
+      </section>
+
+      <section id="faq" class="section container">
+        <h2>FAQ &amp; Privacy</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Privacy</h3>
+            <p>
+              VidCast has no user accounts, no analytics, and no tracking. Network requests only
+              contact <code>api.github.com</code>, <code>cdn.jsdelivr.net</code>, and
+              <code>raw.githubusercontent.com</code>.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Asset License</h3>
+            <p>
+              Assets are free to use inside videos created with VidCast, including commercial
+              videos. Redistributing the raw files as a standalone pack is not allowed.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>VidCast · Open Source (MIT) · No tracking · Static GitHub Pages site</p>
+      <p>
+        <a href="https://github.com/iammohdrazi/VidCast/issues" target="_blank" rel="noopener">
+          Report an issue
+        </a>
+        ·
+        <a href="https://github.com/iammohdrazi/VidCast-assets" target="_blank" rel="noopener">
+          Assets Repo
+        </a>
+      </p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

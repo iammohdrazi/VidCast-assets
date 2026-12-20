@@ -1,0 +1,59 @@
+{
+  "id": "run",
+  "name": "Run",
+  "category": "locomotion",
+  "duration": 0.6,
+  "loop": true,
+  "easing": "easeInOutSine",
+  "locomotion": {
+    "strideLength": 210,
+    "cyclesPerSecond": 1.6
+  },
+  "keyframes": [
+    {
+      "time": 0,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -36
+        },
+        "upperLegL": {
+          "rotation": 28
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "parts": {
+        "torso": {
+          "y": -10,
+          "rotation": 4
+        },
+        "upperArmR": {
+          "rotation": -77
+        },
+        "upperLegL": {
+          "rotation": -28
+        }
+      }
+    },
+    {
+      "time": 1,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -36
+        },
+        "upperLegL": {
+          "rotation": 28
+        }
+      }
+    }
+  ]
+}

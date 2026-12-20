@@ -1,0 +1,7 @@
+{
+  "id": "transition_fade_06",
+  "name": "fade 6",
+  "duration": 0.55,
+  "easing": "easeInOutCubic",
+  "effect": "fade"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "indoor_item_03",
+  "name": "Indoor Prop 3",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "indoor",
+    "indoor_item_03",
+    "flat vector",
+    "cartoon",
+    "prop",
+    "element",
+    "explainer",
+    "vidcast",
+    "asset",
+    "sticker"
+  ]
+}

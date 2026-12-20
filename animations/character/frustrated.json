@@ -1,0 +1,55 @@
+{
+  "id": "frustrated",
+  "name": "Frustrated",
+  "category": "gesture",
+  "duration": 1.4,
+  "loop": true,
+  "easing": "easeInOutSine",
+  "keyframes": [
+    {
+      "time": 0,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -12
+        },
+        "upperLegL": {
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "parts": {
+        "torso": {
+          "y": -4,
+          "rotation": 4
+        },
+        "upperArmR": {
+          "rotation": -85
+        },
+        "upperLegL": {
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "time": 1,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -12
+        },
+        "upperLegL": {
+          "rotation": 0
+        }
+      }
+    }
+  ]
+}

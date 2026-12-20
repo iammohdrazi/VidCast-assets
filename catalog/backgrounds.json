@@ -1,0 +1,3231 @@
+{
+  "version": "1.0.0",
+  "count": 60,
+  "items": [
+    {
+      "id": "static_beach_05",
+      "name": "Beach Scene 5",
+      "category": "beach",
+      "type": "static",
+      "tags": [
+        "beach",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_beach_05.svg",
+      "file": "backgrounds/static/static_beach_05.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_beach_05.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_beach_20",
+      "name": "Beach Scene 20",
+      "category": "beach",
+      "type": "static",
+      "tags": [
+        "beach",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_beach_20.svg",
+      "file": "backgrounds/static/static_beach_20.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_beach_20.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_beach_35",
+      "name": "Beach Scene 35",
+      "category": "beach",
+      "type": "static",
+      "tags": [
+        "beach",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_beach_35.svg",
+      "file": "backgrounds/static/static_beach_35.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_beach_35.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_city_15",
+      "name": "City Scene 15",
+      "category": "city",
+      "type": "static",
+      "tags": [
+        "city",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_city_15.svg",
+      "file": "backgrounds/static/static_city_15.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_city_15.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_city_30",
+      "name": "City Scene 30",
+      "category": "city",
+      "type": "static",
+      "tags": [
+        "city",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_city_30.svg",
+      "file": "backgrounds/static/static_city_30.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_city_30.svg",
+          "size": 202,
+          "sha256": "2bc760160d501d26c2b5ba7095e18238f14b9b7766d5d7b5638557f0e5243701"
+        }
+      ]
+    },
+    {
+      "id": "static_desert_08",
+      "name": "Desert Scene 8",
+      "category": "desert",
+      "type": "static",
+      "tags": [
+        "desert",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_desert_08.svg",
+      "file": "backgrounds/static/static_desert_08.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_desert_08.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_desert_23",
+      "name": "Desert Scene 23",
+      "category": "desert",
+      "type": "static",
+      "tags": [
+        "desert",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_desert_23.svg",
+      "file": "backgrounds/static/static_desert_23.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_desert_23.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_factory_11",
+      "name": "Factory Scene 11",
+      "category": "factory",
+      "type": "static",
+      "tags": [
+        "factory",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_factory_11.svg",
+      "file": "backgrounds/static/static_factory_11.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_factory_11.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_factory_26",
+      "name": "Factory Scene 26",
+      "category": "factory",
+      "type": "static",
+      "tags": [
+        "factory",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_factory_26.svg",
+      "file": "backgrounds/static/static_factory_26.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_factory_26.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_farm_07",
+      "name": "Farm Scene 7",
+      "category": "farm",
+      "type": "static",
+      "tags": [
+        "farm",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_farm_07.svg",
+      "file": "backgrounds/static/static_farm_07.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_farm_07.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_farm_22",
+      "name": "Farm Scene 22",
+      "category": "farm",
+      "type": "static",
+      "tags": [
+        "farm",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_farm_22.svg",
+      "file": "backgrounds/static/static_farm_22.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_farm_22.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "static_forest_06",
+      "name": "Forest Scene 6",
+      "category": "forest",
+      "type": "static",
+      "tags": [
+        "forest",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_forest_06.svg",
+      "file": "backgrounds/static/static_forest_06.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_forest_06.svg",
+          "size": 202,
+          "sha256": "2bc760160d501d26c2b5ba7095e18238f14b9b7766d5d7b5638557f0e5243701"
+        }
+      ]
+    },
+    {
+      "id": "static_forest_21",
+      "name": "Forest Scene 21",
+      "category": "forest",
+      "type": "static",
+      "tags": [
+        "forest",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_forest_21.svg",
+      "file": "backgrounds/static/static_forest_21.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_forest_21.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_highway_12",
+      "name": "Highway Scene 12",
+      "category": "highway",
+      "type": "static",
+      "tags": [
+        "highway",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_highway_12.svg",
+      "file": "backgrounds/static/static_highway_12.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_highway_12.svg",
+          "size": 202,
+          "sha256": "2bc760160d501d26c2b5ba7095e18238f14b9b7766d5d7b5638557f0e5243701"
+        }
+      ]
+    },
+    {
+      "id": "static_highway_27",
+      "name": "Highway Scene 27",
+      "category": "highway",
+      "type": "static",
+      "tags": [
+        "highway",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_highway_27.svg",
+      "file": "backgrounds/static/static_highway_27.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_highway_27.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_hospital_03",
+      "name": "Hospital Scene 3",
+      "category": "hospital",
+      "type": "static",
+      "tags": [
+        "hospital",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_hospital_03.svg",
+      "file": "backgrounds/static/static_hospital_03.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_hospital_03.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_hospital_18",
+      "name": "Hospital Scene 18",
+      "category": "hospital",
+      "type": "static",
+      "tags": [
+        "hospital",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_hospital_18.svg",
+      "file": "backgrounds/static/static_hospital_18.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_hospital_18.svg",
+          "size": 202,
+          "sha256": "2bc760160d501d26c2b5ba7095e18238f14b9b7766d5d7b5638557f0e5243701"
+        }
+      ]
+    },
+    {
+      "id": "static_hospital_33",
+      "name": "Hospital Scene 33",
+      "category": "hospital",
+      "type": "static",
+      "tags": [
+        "hospital",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_hospital_33.svg",
+      "file": "backgrounds/static/static_hospital_33.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_hospital_33.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_night_10",
+      "name": "Night Scene 10",
+      "category": "night",
+      "type": "static",
+      "tags": [
+        "night",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_night_10.svg",
+      "file": "backgrounds/static/static_night_10.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_night_10.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "static_night_25",
+      "name": "Night Scene 25",
+      "category": "night",
+      "type": "static",
+      "tags": [
+        "night",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_night_25.svg",
+      "file": "backgrounds/static/static_night_25.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_night_25.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_office_02",
+      "name": "Office Scene 2",
+      "category": "office",
+      "type": "static",
+      "tags": [
+        "office",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_office_02.svg",
+      "file": "backgrounds/static/static_office_02.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_office_02.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_office_17",
+      "name": "Office Scene 17",
+      "category": "office",
+      "type": "static",
+      "tags": [
+        "office",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_office_17.svg",
+      "file": "backgrounds/static/static_office_17.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_office_17.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_office_32",
+      "name": "Office Scene 32",
+      "category": "office",
+      "type": "static",
+      "tags": [
+        "office",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_office_32.svg",
+      "file": "backgrounds/static/static_office_32.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_office_32.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_park_01",
+      "name": "Park Scene 1",
+      "category": "park",
+      "type": "static",
+      "tags": [
+        "park",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_park_01.svg",
+      "file": "backgrounds/static/static_park_01.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_park_01.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_park_16",
+      "name": "Park Scene 16",
+      "category": "park",
+      "type": "static",
+      "tags": [
+        "park",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_park_16.svg",
+      "file": "backgrounds/static/static_park_16.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_park_16.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "static_park_31",
+      "name": "Park Scene 31",
+      "category": "park",
+      "type": "static",
+      "tags": [
+        "park",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_park_31.svg",
+      "file": "backgrounds/static/static_park_31.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_park_31.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_school_04",
+      "name": "School Scene 4",
+      "category": "school",
+      "type": "static",
+      "tags": [
+        "school",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_school_04.svg",
+      "file": "backgrounds/static/static_school_04.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_school_04.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "static_school_19",
+      "name": "School Scene 19",
+      "category": "school",
+      "type": "static",
+      "tags": [
+        "school",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_school_19.svg",
+      "file": "backgrounds/static/static_school_19.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_school_19.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_school_34",
+      "name": "School Scene 34",
+      "category": "school",
+      "type": "static",
+      "tags": [
+        "school",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_school_34.svg",
+      "file": "backgrounds/static/static_school_34.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_school_34.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "static_snow_09",
+      "name": "Snow Scene 9",
+      "category": "snow",
+      "type": "static",
+      "tags": [
+        "snow",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_snow_09.svg",
+      "file": "backgrounds/static/static_snow_09.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_snow_09.svg",
+          "size": 202,
+          "sha256": "7ed4ced24f35607ad98ddb76a6c94caf19d95322b3d0b7fde43aa3f18062eeed"
+        }
+      ]
+    },
+    {
+      "id": "static_snow_24",
+      "name": "Snow Scene 24",
+      "category": "snow",
+      "type": "static",
+      "tags": [
+        "snow",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_snow_24.svg",
+      "file": "backgrounds/static/static_snow_24.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_snow_24.svg",
+          "size": 202,
+          "sha256": "2bc760160d501d26c2b5ba7095e18238f14b9b7766d5d7b5638557f0e5243701"
+        }
+      ]
+    },
+    {
+      "id": "static_space_14",
+      "name": "Space Scene 14",
+      "category": "space",
+      "type": "static",
+      "tags": [
+        "space",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_space_14.svg",
+      "file": "backgrounds/static/static_space_14.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_space_14.svg",
+          "size": 202,
+          "sha256": "fcd301ab48205747601cf4cccb86c4de4897a540b8eb1338846da8c8814f2c45"
+        }
+      ]
+    },
+    {
+      "id": "static_space_29",
+      "name": "Space Scene 29",
+      "category": "space",
+      "type": "static",
+      "tags": [
+        "space",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_space_29.svg",
+      "file": "backgrounds/static/static_space_29.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_space_29.svg",
+          "size": 202,
+          "sha256": "200391c405d30ead1e61ed793dc475b2c882470ba35c89ae3410152e52737c2a"
+        }
+      ]
+    },
+    {
+      "id": "static_village_13",
+      "name": "Village Scene 13",
+      "category": "village",
+      "type": "static",
+      "tags": [
+        "village",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_village_13.svg",
+      "file": "backgrounds/static/static_village_13.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_village_13.svg",
+          "size": 202,
+          "sha256": "a4feada6246e1bd373942b4ef2402fce02eb460cf02d2d1570fc8ee4fcd354df"
+        }
+      ]
+    },
+    {
+      "id": "static_village_28",
+      "name": "Village Scene 28",
+      "category": "village",
+      "type": "static",
+      "tags": [
+        "village",
+        "background",
+        "static",
+        "flat vector",
+        "scene",
+        "cartoon",
+        "explainer",
+        "vidcast",
+        "stage",
+        "backdrop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/static/static_village_28.svg",
+      "file": "backgrounds/static/static_village_28.svg",
+      "layers": [],
+      "files": [
+        {
+          "path": "backgrounds/static/static_village_28.svg",
+          "size": 202,
+          "sha256": "caeb45252d2fb6b650b9331d3df2b197478c0e11c1ddb500f5bee54b3e25c9a8"
+        }
+      ]
+    },
+    {
+      "id": "parallax_beach_05",
+      "name": "Parallax Beach 5",
+      "category": "beach",
+      "type": "animated",
+      "weather": "rain",
+      "tags": [
+        "beach",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_beach_05/preview.svg",
+      "file": "backgrounds/animated/parallax_beach_05/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_beach_05/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_beach_05/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_beach_05/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_beach_05/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_beach_05/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_beach_05/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_05/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_05/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_05/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_05/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_05/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_beach_20",
+      "name": "Parallax Beach 20",
+      "category": "beach",
+      "type": "animated",
+      "weather": "rain",
+      "tags": [
+        "beach",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_beach_20/preview.svg",
+      "file": "backgrounds/animated/parallax_beach_20/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_beach_20/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_beach_20/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_beach_20/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_beach_20/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_beach_20/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_beach_20/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_20/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_20/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_20/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_20/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_beach_20/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_city_15",
+      "name": "Parallax City 15",
+      "category": "city",
+      "type": "animated",
+      "weather": "rain",
+      "tags": [
+        "city",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_city_15/preview.svg",
+      "file": "backgrounds/animated/parallax_city_15/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_city_15/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_city_15/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_city_15/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_city_15/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_city_15/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_city_15/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_city_15/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_city_15/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_city_15/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_city_15/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_city_15/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_desert_08",
+      "name": "Parallax Desert 8",
+      "category": "desert",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "desert",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_desert_08/preview.svg",
+      "file": "backgrounds/animated/parallax_desert_08/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_desert_08/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_desert_08/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_desert_08/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_desert_08/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_desert_08/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_desert_08/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_08/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_08/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_08/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_08/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_08/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_desert_23",
+      "name": "Parallax Desert 23",
+      "category": "desert",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "desert",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_desert_23/preview.svg",
+      "file": "backgrounds/animated/parallax_desert_23/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_desert_23/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_desert_23/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_desert_23/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_desert_23/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_desert_23/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_desert_23/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_23/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_23/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_23/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_23/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_desert_23/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_factory_11",
+      "name": "Parallax Factory 11",
+      "category": "factory",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "factory",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_factory_11/preview.svg",
+      "file": "backgrounds/animated/parallax_factory_11/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_factory_11/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_factory_11/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_factory_11/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_factory_11/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_factory_11/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_factory_11/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_factory_11/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_factory_11/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_factory_11/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_factory_11/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_factory_11/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_farm_07",
+      "name": "Parallax Farm 7",
+      "category": "farm",
+      "type": "animated",
+      "weather": "snow",
+      "tags": [
+        "farm",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_farm_07/preview.svg",
+      "file": "backgrounds/animated/parallax_farm_07/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_farm_07/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_farm_07/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_farm_07/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_farm_07/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_farm_07/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_farm_07/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_07/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_07/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_07/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_07/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_07/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_farm_22",
+      "name": "Parallax Farm 22",
+      "category": "farm",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "farm",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_farm_22/preview.svg",
+      "file": "backgrounds/animated/parallax_farm_22/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_farm_22/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_farm_22/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_farm_22/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_farm_22/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_farm_22/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_farm_22/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_22/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_22/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_22/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_22/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_farm_22/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_forest_06",
+      "name": "Parallax Forest 6",
+      "category": "forest",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "forest",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_forest_06/preview.svg",
+      "file": "backgrounds/animated/parallax_forest_06/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_forest_06/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_forest_06/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_forest_06/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_forest_06/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_forest_06/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_forest_06/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_06/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_06/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_06/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_06/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_06/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_forest_21",
+      "name": "Parallax Forest 21",
+      "category": "forest",
+      "type": "animated",
+      "weather": "snow",
+      "tags": [
+        "forest",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_forest_21/preview.svg",
+      "file": "backgrounds/animated/parallax_forest_21/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_forest_21/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_forest_21/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_forest_21/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_forest_21/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_forest_21/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_forest_21/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_21/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_21/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_21/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_21/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_forest_21/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_highway_12",
+      "name": "Parallax Highway 12",
+      "category": "highway",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "highway",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_highway_12/preview.svg",
+      "file": "backgrounds/animated/parallax_highway_12/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_highway_12/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_highway_12/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_highway_12/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_highway_12/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_highway_12/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_highway_12/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_highway_12/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_highway_12/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_highway_12/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_highway_12/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_highway_12/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_hospital_03",
+      "name": "Parallax Hospital 3",
+      "category": "hospital",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "hospital",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_hospital_03/preview.svg",
+      "file": "backgrounds/animated/parallax_hospital_03/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_hospital_03/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_hospital_03/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_hospital_03/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_hospital_03/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_hospital_03/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_03/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_hospital_18",
+      "name": "Parallax Hospital 18",
+      "category": "hospital",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "hospital",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_hospital_18/preview.svg",
+      "file": "backgrounds/animated/parallax_hospital_18/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_hospital_18/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_hospital_18/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_hospital_18/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_hospital_18/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_hospital_18/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_hospital_18/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_night_10",
+      "name": "Parallax Night 10",
+      "category": "night",
+      "type": "animated",
+      "weather": "rain",
+      "tags": [
+        "night",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_night_10/preview.svg",
+      "file": "backgrounds/animated/parallax_night_10/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_night_10/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_night_10/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_night_10/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_night_10/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_night_10/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_night_10/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_10/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_10/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_10/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_10/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_10/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_night_25",
+      "name": "Parallax Night 25",
+      "category": "night",
+      "type": "animated",
+      "weather": "rain",
+      "tags": [
+        "night",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_night_25/preview.svg",
+      "file": "backgrounds/animated/parallax_night_25/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_night_25/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_night_25/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_night_25/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_night_25/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_night_25/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_night_25/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_25/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_25/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_25/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_25/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_night_25/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_office_02",
+      "name": "Parallax Office 2",
+      "category": "office",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "office",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_office_02/preview.svg",
+      "file": "backgrounds/animated/parallax_office_02/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_office_02/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_office_02/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_office_02/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_office_02/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_office_02/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_office_02/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_02/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_02/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_02/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_02/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_02/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_office_17",
+      "name": "Parallax Office 17",
+      "category": "office",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "office",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_office_17/preview.svg",
+      "file": "backgrounds/animated/parallax_office_17/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_office_17/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_office_17/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_office_17/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_office_17/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_office_17/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_office_17/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_17/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_17/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_17/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_17/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_office_17/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_park_01",
+      "name": "Parallax Park 1",
+      "category": "park",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "park",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_park_01/preview.svg",
+      "file": "backgrounds/animated/parallax_park_01/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_park_01/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_park_01/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_park_01/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_park_01/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_park_01/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_park_01/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_01/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_01/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_01/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_01/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_01/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_park_16",
+      "name": "Parallax Park 16",
+      "category": "park",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "park",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_park_16/preview.svg",
+      "file": "backgrounds/animated/parallax_park_16/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_park_16/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_park_16/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_park_16/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_park_16/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_park_16/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_park_16/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_16/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_16/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_16/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_16/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_park_16/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_school_04",
+      "name": "Parallax School 4",
+      "category": "school",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "school",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_school_04/preview.svg",
+      "file": "backgrounds/animated/parallax_school_04/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_school_04/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_school_04/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_school_04/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_school_04/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_school_04/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_school_04/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_04/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_04/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_04/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_04/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_04/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_school_19",
+      "name": "Parallax School 19",
+      "category": "school",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "school",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_school_19/preview.svg",
+      "file": "backgrounds/animated/parallax_school_19/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_school_19/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_school_19/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_school_19/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_school_19/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_school_19/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_school_19/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_19/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_19/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_19/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_19/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_school_19/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_snow_09",
+      "name": "Parallax Snow 9",
+      "category": "snow",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "snow",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_snow_09/preview.svg",
+      "file": "backgrounds/animated/parallax_snow_09/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_snow_09/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_snow_09/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_snow_09/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_snow_09/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_snow_09/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_snow_09/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_09/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_09/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_09/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_09/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_09/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_snow_24",
+      "name": "Parallax Snow 24",
+      "category": "snow",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "snow",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_snow_24/preview.svg",
+      "file": "backgrounds/animated/parallax_snow_24/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_snow_24/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_snow_24/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_snow_24/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_snow_24/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_snow_24/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_snow_24/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_24/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_24/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_24/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_24/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_snow_24/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_space_14",
+      "name": "Parallax Space 14",
+      "category": "space",
+      "type": "animated",
+      "weather": "snow",
+      "tags": [
+        "space",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_space_14/preview.svg",
+      "file": "backgrounds/animated/parallax_space_14/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_space_14/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_space_14/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_space_14/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_space_14/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_space_14/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_space_14/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_space_14/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_space_14/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_space_14/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_space_14/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_space_14/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    },
+    {
+      "id": "parallax_village_13",
+      "name": "Parallax Village 13",
+      "category": "village",
+      "type": "animated",
+      "weather": "none",
+      "tags": [
+        "village",
+        "parallax",
+        "animated",
+        "background",
+        "side-scrolling",
+        "seamless",
+        "flat vector",
+        "cartoon",
+        "explainer",
+        "vidcast"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "thumb": "backgrounds/animated/parallax_village_13/preview.svg",
+      "file": "backgrounds/animated/parallax_village_13/preview.svg",
+      "layers": [
+        {
+          "id": "sky",
+          "file": "backgrounds/animated/parallax_village_13/sky.svg",
+          "scrollRatio": 0.08,
+          "tileX": true
+        },
+        {
+          "id": "far",
+          "file": "backgrounds/animated/parallax_village_13/far.svg",
+          "scrollRatio": 0.25,
+          "tileX": true
+        },
+        {
+          "id": "mid",
+          "file": "backgrounds/animated/parallax_village_13/mid.svg",
+          "scrollRatio": 0.55,
+          "tileX": true
+        },
+        {
+          "id": "near",
+          "file": "backgrounds/animated/parallax_village_13/near.svg",
+          "scrollRatio": 0.85,
+          "tileX": true
+        },
+        {
+          "id": "ground",
+          "file": "backgrounds/animated/parallax_village_13/ground.svg",
+          "scrollRatio": 1,
+          "tileX": true
+        }
+      ],
+      "files": [
+        {
+          "path": "backgrounds/animated/parallax_village_13/sky.svg",
+          "size": 152,
+          "sha256": "f6062b73e273960e94b9d3daec0c9f53e8604c57a408a8b66680ec1f838c7a88"
+        },
+        {
+          "path": "backgrounds/animated/parallax_village_13/far.svg",
+          "size": 154,
+          "sha256": "342b0a7cd0f3a9f02cd472773f8f84282a4501255bc3b39112b114fc8b3692c1"
+        },
+        {
+          "path": "backgrounds/animated/parallax_village_13/mid.svg",
+          "size": 154,
+          "sha256": "47d2047842894b373f10a4878850e877bd2e6a14762666d32b3320e1cba0f296"
+        },
+        {
+          "path": "backgrounds/animated/parallax_village_13/near.svg",
+          "size": 154,
+          "sha256": "8802408a9ffbd90956225737871bb8e2ee045f9ed104f9f85f408b6a5b3e6362"
+        },
+        {
+          "path": "backgrounds/animated/parallax_village_13/ground.svg",
+          "size": 154,
+          "sha256": "3a8fe8c6cf158c9a5cefeaecbb7593504c08cf136fc74b47892183dc72963634"
+        },
+        {
+          "path": "backgrounds/animated/parallax_village_13/preview.svg",
+          "size": 376,
+          "sha256": "69ee806d36db8197de998a8981139701dc8f22849f1ff9cb2977237f2b3453c4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "walk",
+  "name": "Walk",
+  "category": "locomotion",
+  "duration": 1,
+  "loop": true,
+  "easing": "easeInOutSine",
+  "locomotion": {
+    "strideLength": 140,
+    "cyclesPerSecond": 1
+  },
+  "keyframes": [
+    {
+      "time": 0,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -24
+        },
+        "upperLegL": {
+          "rotation": 28
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "parts": {
+        "torso": {
+          "y": -10,
+          "rotation": 4
+        },
+        "upperArmR": {
+          "rotation": -61
+        },
+        "upperLegL": {
+          "rotation": -28
+        }
+      }
+    },
+    {
+      "time": 1,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -24
+        },
+        "upperLegL": {
+          "rotation": 28
+        }
+      }
+    }
+  ]
+}
