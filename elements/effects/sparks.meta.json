@@ -1,0 +1,26 @@
+{
+  "id": "sparks",
+  "name": "Sparks",
+  "version": "1.0.0",
+  "defaultLayer": "foreground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "sparks",
+    "electric",
+    "fire",
+    "flash",
+    "energy",
+    "effects",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": false
+  }
+}

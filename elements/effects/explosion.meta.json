@@ -1,0 +1,26 @@
+{
+  "id": "explosion",
+  "name": "Explosion",
+  "version": "1.0.0",
+  "defaultLayer": "foreground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "explosion",
+    "boom",
+    "blast",
+    "dhamaka",
+    "burst",
+    "effects",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": false
+  }
+}

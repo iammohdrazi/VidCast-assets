@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "count": 120,
+  "count": 131,
   "items": [
     {
       "id": "bubbles_item_01",
@@ -703,6 +703,75 @@
       ]
     },
     {
+      "id": "ditch",
+      "name": "Ditch",
+      "category": "city",
+      "tags": [
+        "ditch",
+        "hole",
+        "pit",
+        "gaddha",
+        "trench",
+        "ground",
+        "city",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/ditch.svg",
+      "file": "elements/city/ditch.svg",
+      "files": [
+        {
+          "path": "elements/city/ditch.svg",
+          "size": 245,
+          "sha256": "fdd9eb1f93f806abf2384f8e81d3314d616b02e0394f8a6da9211aebce52d521"
+        }
+      ]
+    },
+    {
+      "id": "warning_sign",
+      "name": "Warning Sign",
+      "category": "city",
+      "tags": [
+        "warning",
+        "danger",
+        "caution",
+        "sign",
+        "khatra",
+        "city",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/city/warning_sign.svg",
+      "file": "elements/city/warning_sign.svg",
+      "files": [
+        {
+          "path": "elements/city/warning_sign.svg",
+          "size": 444,
+          "sha256": "9377d1277c34831ef4e7d8e81b1d09dc54d4dc69443154da26812a223512dcae"
+        }
+      ]
+    },
+    {
       "id": "effects_item_01",
       "name": "Effects Prop 1",
       "category": "effects",
@@ -1049,6 +1118,143 @@
           "path": "elements/effects/effects_item_10.svg",
           "size": 198,
           "sha256": "d36a2ed5066920636deecf2fd761b51f5e8df2344dc883010553e914fb585982"
+        }
+      ]
+    },
+    {
+      "id": "explosion",
+      "name": "Explosion",
+      "category": "effects",
+      "tags": [
+        "explosion",
+        "boom",
+        "blast",
+        "dhamaka",
+        "burst",
+        "effects",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/explosion.svg",
+      "file": "elements/effects/explosion.svg",
+      "files": [
+        {
+          "path": "elements/effects/explosion.svg",
+          "size": 305,
+          "sha256": "617cb23c5ef576c3a76ca0da5870cf15febe009ff86314843896eb98576f94c5"
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "category": "effects",
+      "tags": [
+        "fire",
+        "flame",
+        "aag",
+        "burning",
+        "hot",
+        "emergency",
+        "effects",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/fire.svg",
+      "file": "elements/effects/fire.svg",
+      "files": [
+        {
+          "path": "elements/effects/fire.svg",
+          "size": 287,
+          "sha256": "5091a6c2cf69d132e2921126e1da29f2a29fd15f103b86b1e74c92833b02981d"
+        }
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "category": "effects",
+      "tags": [
+        "smoke",
+        "dhua",
+        "cloud",
+        "fire",
+        "steam",
+        "effects",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/smoke.svg",
+      "file": "elements/effects/smoke.svg",
+      "files": [
+        {
+          "path": "elements/effects/smoke.svg",
+          "size": 341,
+          "sha256": "dac3ee7a565c2726b675cc03ed663b55c1678be1ed7fc6de1cb1f849f5ace6d0"
+        }
+      ]
+    },
+    {
+      "id": "sparks",
+      "name": "Sparks",
+      "category": "effects",
+      "tags": [
+        "sparks",
+        "electric",
+        "fire",
+        "flash",
+        "energy",
+        "effects",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "foreground",
+      "movesWithGround": false,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/effects/sparks.svg",
+      "file": "elements/effects/sparks.svg",
+      "files": [
+        {
+          "path": "elements/effects/sparks.svg",
+          "size": 226,
+          "sha256": "f0243ea3635823574784eda7cc77b12153f80e75bdf24c581fb9fd11644f92fe"
         }
       ]
     },
@@ -3503,6 +3709,142 @@
       ]
     },
     {
+      "id": "ambulance",
+      "name": "Ambulance",
+      "category": "vehicles",
+      "tags": [
+        "ambulance",
+        "hospital",
+        "medical",
+        "siren",
+        "emergency",
+        "vehicles",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/ambulance.svg",
+      "file": "elements/vehicles/ambulance.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/ambulance.svg",
+          "size": 413,
+          "sha256": "ea3210c6e31aa013a3f1e6d7b8d486326dad99fab5f4423042cbf62202bb7c42"
+        }
+      ]
+    },
+    {
+      "id": "excavator",
+      "name": "Excavator",
+      "category": "vehicles",
+      "tags": [
+        "excavator",
+        "jcb",
+        "construction",
+        "dig",
+        "machine",
+        "vehicles",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/excavator.svg",
+      "file": "elements/vehicles/excavator.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/excavator.svg",
+          "size": 427,
+          "sha256": "4429aa618f0eb726c5d53fa41a5c34d16ea725b2b82acb60907edfc5fec49939"
+        }
+      ]
+    },
+    {
+      "id": "fire_truck",
+      "name": "Fire Truck",
+      "category": "vehicles",
+      "tags": [
+        "fire_truck",
+        "firefighter",
+        "engine",
+        "siren",
+        "aag",
+        "vehicles",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/fire_truck.svg",
+      "file": "elements/vehicles/fire_truck.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/fire_truck.svg",
+          "size": 395,
+          "sha256": "e6374076fe8109622bcbc49df18b1217b8599fe8479afbe6add121bf644c4fe6"
+        }
+      ]
+    },
+    {
+      "id": "police_car",
+      "name": "Police Car",
+      "category": "vehicles",
+      "tags": [
+        "police_car",
+        "cop",
+        "siren",
+        "thana",
+        "emergency",
+        "vehicles",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": true,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/vehicles/police_car.svg",
+      "file": "elements/vehicles/police_car.svg",
+      "files": [
+        {
+          "path": "elements/vehicles/police_car.svg",
+          "size": 395,
+          "sha256": "01713a1627030abc096563e373ecdcbd37f2c43bc24199e88497562ec6380b31"
+        }
+      ]
+    },
+    {
       "id": "vehicles_item_01",
       "name": "Vehicles Prop 1",
       "category": "vehicles",
@@ -3849,6 +4191,40 @@
           "path": "elements/vehicles/vehicles_item_10.svg",
           "size": 198,
           "sha256": "4c200f7decd0b37ef0b1fad34d230f5cf73c1d4f2fdeb2ab52bcd9c9826fbb80"
+        }
+      ]
+    },
+    {
+      "id": "rubble",
+      "name": "Rubble",
+      "category": "workplaces",
+      "tags": [
+        "rubble",
+        "debris",
+        "bricks",
+        "malba",
+        "broken",
+        "workplaces",
+        "script-to-video",
+        "flat vector",
+        "cartoon"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "defaultLayer": "ground",
+      "movesWithGround": true,
+      "isVehicle": false,
+      "size": {
+        "width": 160,
+        "height": 160
+      },
+      "thumb": "elements/workplaces/rubble.svg",
+      "file": "elements/workplaces/rubble.svg",
+      "files": [
+        {
+          "path": "elements/workplaces/rubble.svg",
+          "size": 291,
+          "sha256": "e77f1ae2bef14c86f08fb69766736f5d69d483e818722434d3dd4131283f93f1"
         }
       ]
     },

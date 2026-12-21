@@ -1,0 +1,27 @@
+{
+  "id": "fire",
+  "name": "Fire",
+  "version": "1.0.0",
+  "defaultLayer": "foreground",
+  "movesWithGround": false,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "fire",
+    "flame",
+    "aag",
+    "burning",
+    "hot",
+    "emergency",
+    "effects",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": false
+  }
+}

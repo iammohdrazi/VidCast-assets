@@ -1,0 +1,26 @@
+{
+  "id": "rubble",
+  "name": "Rubble",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "rubble",
+    "debris",
+    "bricks",
+    "malba",
+    "broken",
+    "workplaces",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": true
+  }
+}

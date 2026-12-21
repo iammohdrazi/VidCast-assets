@@ -79,6 +79,17 @@
       "sha256": "859581ca52468502c7aff59525fc14015dca168d6e72832acb3a913458e6cb77"
     },
     {
+      "id": "climb_ladder",
+      "name": "Climb Ladder",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/climb_ladder.json",
+      "size": 725,
+      "sha256": "e8c4b4e43013471eb50ba2c12e39bfc5dfd79c33f5b3cea9ca1ae3027d5522ea"
+    },
+    {
       "id": "confused",
       "name": "Confused",
       "category": "gesture",
@@ -88,6 +99,17 @@
       "file": "animations/character/confused.json",
       "size": 891,
       "sha256": "63a25bf7739dfada1f72e25bd5566bfc88f7e8f34c247a0f39a124cc39c01cd8"
+    },
+    {
+      "id": "crawl",
+      "name": "Crawl",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/crawl.json",
+      "size": 711,
+      "sha256": "b5fae13464812dd87e2317888bfe25878c06dfde94cd00f1956fc6f6a94d2adc"
     },
     {
       "id": "cry",
@@ -189,6 +211,28 @@
       "sha256": "2417be96dfa625ecccab29c4cca0b3d160b08fe804a9ebc44374d866d0fb3f9e"
     },
     {
+      "id": "dig",
+      "name": "Dig",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/dig.json",
+      "size": 707,
+      "sha256": "1a76a7825ddb86cecd3d76ba88f78e2b49b1069c8b7e3cbd87cba4d0a72a3757"
+    },
+    {
+      "id": "fall",
+      "name": "Fall",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/fall.json",
+      "size": 709,
+      "sha256": "ef0b11a22e9f828534ded0d96c348916f649cbd4ec29b39d38876b6b881c3872"
+    },
+    {
       "id": "frustrated",
       "name": "Frustrated",
       "category": "gesture",
@@ -220,6 +264,17 @@
       "file": "animations/character/handshake.json",
       "size": 893,
       "sha256": "8489fb6fd94d4d8302b9be6efe674aa606a02f9b0fe8b2921a427cd9688b0800"
+    },
+    {
+      "id": "hug",
+      "name": "Hug",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/hug.json",
+      "size": 707,
+      "sha256": "23a597fd951e531f263cb15d556f40e6afa09df2b8934736daca5558165d1423"
     },
     {
       "id": "idle",
@@ -354,6 +409,17 @@
       "sha256": "f87b37dd2029ea65dd900e8425ac65780c5b4aa44bc42caab5df7251a7dfdbd1"
     },
     {
+      "id": "panic_run",
+      "name": "Panic Run",
+      "category": "locomotion",
+      "duration": 0.55,
+      "loop": true,
+      "hasLocomotion": true,
+      "file": "animations/character/panic_run.json",
+      "size": 799,
+      "sha256": "4195b46c798273f3272e47fb7120b332e6eb277dc63f75b630e5d8ae138c3a3c"
+    },
+    {
       "id": "phone_call",
       "name": "Phone Call",
       "category": "gesture",
@@ -385,6 +451,17 @@
       "file": "animations/character/point_right.json",
       "size": 897,
       "sha256": "d97658b2bca8dc39ce49ac7ff6640a88b20d087675557b981eac2e19cd011da7"
+    },
+    {
+      "id": "point_sky",
+      "name": "Point Sky",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/point_sky.json",
+      "size": 719,
+      "sha256": "2cbf4ebf6cdb2d3403ff6777db732948910d3377a72f97dd2f7a4d70fce89c5b"
     },
     {
       "id": "point_up",
@@ -429,6 +506,17 @@
       "file": "animations/character/raise_hand.json",
       "size": 894,
       "sha256": "34af43d8a10eae90f7cbecc43432a446ed8296a6933d57c8ded6ceaaba557196"
+    },
+    {
+      "id": "rescue",
+      "name": "Rescue",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/rescue.json",
+      "size": 713,
+      "sha256": "b9ab41c02cf408c05d1d252e17d1842919a092f4b3917762ad9251f3ffd770b2"
     },
     {
       "id": "run",
@@ -484,6 +572,17 @@
       "file": "animations/character/shocked.json",
       "size": 888,
       "sha256": "180a01e4b0f58a6b2ef224b774b0430815865b73f69753ad206f4d5239bc1b1e"
+    },
+    {
+      "id": "shout",
+      "name": "Shout",
+      "category": "action",
+      "duration": 1.2,
+      "loop": true,
+      "hasLocomotion": false,
+      "file": "animations/character/shout.json",
+      "size": 711,
+      "sha256": "4a6d8b0ba0796da48a2758b0b36a3a97e76369f46bc4f84500fda7e2bb14f852"
     },
     {
       "id": "shy",

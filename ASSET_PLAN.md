@@ -25,6 +25,13 @@ Run `npm run status` to compare this plan against what currently exists in `cata
 - [ ] 25+ transitions
 - [ ] 100+ synthesized SFX and short loops
 
+## Needed for Script to Video
+Priority items generated first for dramatic & explainer stories:
+- **Elements**: fire, smoke, explosion, sparks, ditch/hole, excavator, rubble, ambulance, fire_truck, police_car, warning_sign, siren_light, ladder
+- **Backgrounds**: night_city_fire, day_construction_site, night_street_rain
+- **Character Animations**: panic_run, fall, crawl, rescue, climb_ladder, dig, shout, hug, point_sky
+- **Audio SFX**: fire_crackle, alarm_bell, siren_loop, crash_impact, footsteps, rain_loop, wind_howl, crowd_gasp, applause
+
 ## Wishlist
 <!-- Add new ideas here as bullet points. Example:
 - astronaut (character)

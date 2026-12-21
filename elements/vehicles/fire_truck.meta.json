@@ -1,0 +1,26 @@
+{
+  "id": "fire_truck",
+  "name": "Fire Truck",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": true,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "fire_truck",
+    "firefighter",
+    "engine",
+    "siren",
+    "aag",
+    "vehicles",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": true
+  }
+}

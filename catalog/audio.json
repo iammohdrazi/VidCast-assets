@@ -1,7 +1,67 @@
 {
   "version": "1.0.0",
-  "count": 100,
+  "count": 104,
   "items": [
+    {
+      "id": "alarm_bell",
+      "name": "Alarm Bell",
+      "category": "sfx",
+      "tags": [
+        "sfx",
+        "alarm",
+        "bell"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "file": "audio/sfx/alarm_bell.wav",
+      "files": [
+        {
+          "path": "audio/sfx/alarm_bell.wav",
+          "size": 17684,
+          "sha256": "2b403dd0a361ee6ea661fac409c3c785cb5509c0d272301a4a7055c6f51408b1"
+        }
+      ]
+    },
+    {
+      "id": "crash_impact",
+      "name": "Crash Impact",
+      "category": "sfx",
+      "tags": [
+        "sfx",
+        "crash",
+        "impact"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "file": "audio/sfx/crash_impact.wav",
+      "files": [
+        {
+          "path": "audio/sfx/crash_impact.wav",
+          "size": 15478,
+          "sha256": "90f5b9f60e6128e89a498b5aceb63defa9531dfe158fbed4de6e2255adbd869b"
+        }
+      ]
+    },
+    {
+      "id": "fire_crackle",
+      "name": "Fire Crackle",
+      "category": "sfx",
+      "tags": [
+        "sfx",
+        "fire",
+        "crackle"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "file": "audio/sfx/fire_crackle.wav",
+      "files": [
+        {
+          "path": "audio/sfx/fire_crackle.wav",
+          "size": 19888,
+          "sha256": "bfc61e4176ea6dc4cb4f65c5d1e8fee74ab6e25d456ef6ba48d6811617556bbb"
+        }
+      ]
+    },
     {
       "id": "sfx_01",
       "name": "Sfx 01",
@@ -1599,6 +1659,26 @@
           "path": "audio/sfx/sfx_80.wav",
           "size": 7982,
           "sha256": "7fb88db440a711c26081313554168c113c21f9a572a148e0648ac20477a44feb"
+        }
+      ]
+    },
+    {
+      "id": "siren_loop",
+      "name": "Siren Loop",
+      "category": "sfx",
+      "tags": [
+        "sfx",
+        "siren",
+        "loop"
+      ],
+      "version": "1.0.0",
+      "license": "VidCast Assets License v1.0",
+      "file": "audio/sfx/siren_loop.wav",
+      "files": [
+        {
+          "path": "audio/sfx/siren_loop.wav",
+          "size": 24298,
+          "sha256": "5f21b251e6df8b21bffbd7d75470dca04fe7008951249c9ee6f62d3ca6c782a2"
         }
       ]
     },

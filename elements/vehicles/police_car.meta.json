@@ -1,0 +1,26 @@
+{
+  "id": "police_car",
+  "name": "Police Car",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": true,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "police_car",
+    "cop",
+    "siren",
+    "thana",
+    "emergency",
+    "vehicles",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dig",
+  "name": "Dig",
+  "category": "action",
+  "duration": 1.2,
+  "loop": true,
+  "easing": "easeInOutSine",
+  "keyframes": [
+    {
+      "time": 0,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -20
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "parts": {
+        "torso": {
+          "y": -12,
+          "rotation": 8
+        },
+        "upperArmR": {
+          "rotation": -120
+        }
+      }
+    },
+    {
+      "time": 1,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -20
+        }
+      }
+    }
+  ]
+}

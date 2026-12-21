@@ -1,0 +1,27 @@
+{
+  "id": "ditch",
+  "name": "Ditch",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": false,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "ditch",
+    "hole",
+    "pit",
+    "gaddha",
+    "trench",
+    "ground",
+    "city",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": true
+  }
+}

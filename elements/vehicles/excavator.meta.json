@@ -1,0 +1,26 @@
+{
+  "id": "excavator",
+  "name": "Excavator",
+  "version": "1.0.0",
+  "defaultLayer": "ground",
+  "movesWithGround": true,
+  "isVehicle": true,
+  "size": {
+    "width": 160,
+    "height": 160
+  },
+  "tags": [
+    "excavator",
+    "jcb",
+    "construction",
+    "dig",
+    "machine",
+    "vehicles",
+    "script-to-video",
+    "flat vector",
+    "cartoon"
+  ],
+  "aiHints": {
+    "groundAnchored": true
+  }
+}

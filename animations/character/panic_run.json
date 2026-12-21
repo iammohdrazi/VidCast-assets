@@ -1,0 +1,50 @@
+{
+  "id": "panic_run",
+  "name": "Panic Run",
+  "category": "locomotion",
+  "duration": 0.55,
+  "loop": true,
+  "easing": "easeInOutSine",
+  "locomotion": {
+    "strideLength": 230,
+    "cyclesPerSecond": 1.8
+  },
+  "keyframes": [
+    {
+      "time": 0,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -20
+        }
+      }
+    },
+    {
+      "time": 0.5,
+      "parts": {
+        "torso": {
+          "y": -12,
+          "rotation": 8
+        },
+        "upperArmR": {
+          "rotation": -120
+        }
+      }
+    },
+    {
+      "time": 1,
+      "parts": {
+        "torso": {
+          "y": 0,
+          "rotation": 0
+        },
+        "upperArmR": {
+          "rotation": -20
+        }
+      }
+    }
+  ]
+}
